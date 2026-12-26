@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn tập Tiếng Anh 2</title>
+<meta name="claude:search" content="Cuốn vở 3D ôn tập Tiếng Anh lớp 2 học kì I, lật từng trang theo từng bài. Có từ vựng và mẫu câu Unit 1 đến Unit 8, bài tập Reading, Writing, Vocabulary, Grammar với đáp án điền sẵn bằng mực đỏ. Có nút che đáp án để tự làm rồi chạm mở từng câu, chạm chữ để nghe đọc. English grade 2 review workbook, flip book, answer key, flashcards.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@700;800&family=Patrick+Hand&display=swap">
+<style>
+:root{--desk:#0b62a8;--desk2:#084a82;--paper:#fff;--ink:#14263a;--soft:#4a5f75;--rule:#cfe2f3;--red:#c8102e;--sun:#ffd23f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--desk:#0a2740;--desk2:#061a2c}}
+:root[data-theme=dark]{--desk:#0a2740;--desk2:#061a2c}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light}
+body{margin:0;background:var(--desk);color:#fff;font:17px/1.5 Andika,Verdana,sans-serif;overflow-x:clip;padding-bottom:88px}
+h1,h2,h3{font-family:"Baloo 2",Verdana,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+p,ol,ul{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1fr);max-width:1160px;margin:auto;padding:22px 16px 30px 30px;gap:36px;align-items:start}
+nav{display:none}
+#stage{position:relative;perspective:2200px;perspective-origin:50% 320px;min-height:560px}
+/* chồng giấy phía dưới trang đang mở */
+#stage::before{content:"";position:absolute;inset:5px -9px -11px 4px;border-radius:6px 16px 16px 6px;background:#fff;box-shadow:inset -3px -3px 0 #b9d2e8,inset -6px -7px 0 #fff,inset -7px -8px 0 #b9d2e8,0 22px 34px #0006}
+.sheet{position:relative;transform-origin:0 50%;transform-style:preserve-3d}
+.sheet.out{position:absolute;top:0;left:0;right:0}
+.sheet>.bk{position:absolute;inset:0;border-radius:6px 16px 16px 6px;background:#e9f2fa linear-gradient(90deg,#0002,#0000 12%);transform:translateZ(-1px) rotateY(180deg);backface-visibility:hidden}
+.page{position:relative;min-height:560px;color:var(--ink);background:var(--paper);border-radius:6px 16px 16px 6px;padding:26px 26px 34px 38px;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-origin:50% 40%;transition:transform .25s}
+.page,.page div,.page ol,.page ul,.page li{transform-style:preserve-3d}
+/* gáy lò xo */
+.page::before{content:"";position:absolute;left:-15px;top:18px;bottom:18px;width:34px;background:radial-gradient(circle at 26px 20px,var(--desk2) 5px,#0000 5.6px) 0 0/34px 40px repeat-y,linear-gradient(#0000 14px,#7f93a6 14px,#f4f8fb 18px,#8ea2b5 23px,#0000 23px) 0 0/27px 40px repeat-y;pointer-events:none}
+.page h2{font-size:clamp(28px,5vw,40px);font-weight:800}
+.lead{color:var(--soft);margin:6px 0 20px;max-width:62ch}
+.pic img{transform:translateZ(30px);mix-blend-mode:normal}
+/* đáp án: ô lật 3D */
+.a{position:relative;display:inline-block;transform-style:preserve-3d;transition:transform .5s;transform:translateZ(16px);border:0;background:none;padding:0;cursor:pointer;color:var(--red);font:1.3em/1.3 "Patrick Hand","Comic Sans MS",cursive;text-align:start;min-width:1.7em;vertical-align:baseline}
+.a>span{display:block;backface-visibility:hidden;border-bottom:2px solid var(--rule);padding:0 .3em}
+.a>i{position:absolute;inset:0;display:grid;place-items:center;border-radius:8px;background:var(--sun);color:#14263a;font:700 17px/1 Andika,Verdana,sans-serif;transform:rotateX(180deg);backface-visibility:hidden;box-shadow:inset 0 -3px 0 #d9a800}
+.a.hid{transform:translateZ(16px) rotateX(180deg)}
+.say{border:0;background:none;padding:0;cursor:pointer;text-align:start}
+.a:hover>span,.say:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+/* bìa */
+.cover{background:var(--sun);text-align:center;display:grid;align-content:space-between;gap:12px;min-height:640px;padding-bottom:26px}
+.cover h1{font-size:clamp(38px,8.4vw,64px);font-weight:800}
+.cover p{font-size:18px}
+.scene{position:relative;height:clamp(290px,60vw,410px);max-width:560px;width:92%;margin:auto;animation:sway 9s ease-in-out infinite alternate}
+.scene img{position:absolute}
+.floor{position:absolute;left:3%;right:3%;bottom:-2%;height:24%;background:#5fae3a;border-radius:50%;transform:translateZ(-20px)}
+@keyframes sway{from{transform:translateZ(130px) rotateY(-11deg)}to{transform:translateZ(130px) rotateY(11deg)}}
+.go{justify-self:center}
+.btn{min-height:48px;border:0;border-radius:12px;padding:8px 18px;font-weight:700;cursor:pointer;background:var(--sun);color:#14263a;box-shadow:0 4px 0 #c79a00}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #c79a00}.btn:disabled{opacity:.45;cursor:default}
+.cover .btn{background:var(--desk);color:#fff;box-shadow:0 4px 0 var(--desk2)}
+/* trang Unit */
+.words{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.words li{border-radius:16px;background:#e6f2fc;padding:14px 10px 12px;text-align:center;box-shadow:0 6px 0 #c4dcf0}
+.words .pic{height:130px;display:grid;place-items:center;background:#fff;border-radius:10px;margin-bottom:10px;padding:8px}
+.words img,.words svg{max-height:114px;max-width:100%;transform:translateZ(38px)}
+.words .say{display:block;width:100%;min-height:44px;text-align:center;font:800 clamp(23px,4vw,30px)/1.1 "Baloo 2",Verdana,sans-serif}
+.words .say b{color:var(--red);font-weight:800}
+.words .a{font-size:20px;text-align:center}
+.pat{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:20px;margin-top:28px;align-items:center}
+.pat h3{font-size:22px;margin-bottom:4px}
+.pat .big{font-size:22px;line-height:1.4;font-weight:700}
+.pat .big .say,.pat .eg .say{display:block;min-height:36px}
+.pat .use{color:var(--soft);margin:8px 0 14px}
+.pat img{max-height:190px;margin:auto}
+/* danh sách bài tập */
+.q{display:grid;gap:0}
+.q li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:6px 10px;align-items:center;padding:11px 0;border-bottom:1.5px solid var(--rule)}
+.q.im li{grid-template-columns:30px 118px minmax(0,1fr)}
+.q b.n{font:800 21px/1 "Baloo 2",Verdana,sans-serif}
+.q .pic{height:84px;display:grid;place-items:center}.q .pic img{max-height:84px}
+.q small,.note{font-size:15px;color:var(--soft)}
+.q small{display:block}
+.bank{display:flex;flex-wrap:wrap;gap:8px 10px;margin-bottom:12px}
+.bank span{border:2px solid var(--desk);border-radius:10px;padding:3px 14px;font-weight:700}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.tiles span{background:#e6f2fc;border-radius:8px;padding:3px 11px;box-shadow:0 3px 0 #c4dcf0}
+.note{margin-top:16px;max-width:66ch}
+/* nối tranh */
+.match{display:grid;grid-template-columns:minmax(0,1fr) 13% minmax(96px,30%)}
+.match>ol{display:grid;grid-auto-rows:118px}
+.match li{display:flex;align-items:center;gap:8px;border-bottom:1.5px solid var(--rule)}
+.match .l li{flex-wrap:wrap;align-content:center}
+.match .r li{justify-content:flex-end}
+.match .r img{max-height:104px;max-width:calc(100% - 24px)}
+.match svg{width:100%;height:590px;overflow:visible}
+.match line{stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke;transition:opacity .4s}
+.pair{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:22px}
+.pair .q li{height:61px;padding:4px 0;grid-template-columns:34px minmax(0,1fr) auto}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pics li{display:grid;grid-template-columns:20px minmax(0,1fr);height:114px;align-items:center;background:#fff;border:2px solid var(--rule);border-radius:12px;padding:6px 8px;font-weight:700}
+.pics img{max-height:98px;margin:auto}
+/* thanh điều khiển */
+#bar{position:fixed;z-index:5;left:0;right:0;bottom:0;background:var(--desk2);padding:10px max(12px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+#bar div{max-width:760px;margin:auto;display:flex;gap:9px;align-items:center}
+#bar select{flex:1;min-height:48px;font-size:16px;border-radius:12px;border:2px solid #ffffff70;background:var(--desk2);color:#fff;padding:0 8px;text-overflow:ellipsis}
+#bar .ar{width:52px;padding:0;font-size:22px}
+@media(min-width:1000px){
+ main{grid-template-columns:270px minmax(0,1fr);padding-top:34px}
+ nav{display:block}nav h2{font-size:32px;margin-bottom:14px}
+ nav button{display:block;width:100%;min-height:36px;padding:4px 12px;border:0;border-radius:9px;background:none;color:#fff;text-align:start;cursor:pointer;font-size:16px}
+ nav button:hover{background:#ffffff24}nav button[aria-current]{background:var(--sun);color:#14263a;font-weight:700}
+}
+@media(max-width:600px){
+ body{font-size:16px}
+ main{padding:16px 16px 24px 20px}
+ .page{padding:20px 14px 28px 28px}
+ .words{grid-template-columns:minmax(0,1fr)}
+ .words li{display:grid;grid-template-columns:116px minmax(0,1fr);column-gap:12px;align-items:center;padding:10px;text-align:start}
+ .words .pic{grid-row:1/3;height:98px;margin:0}.words img,.words svg{max-height:84px}
+ .words .say{text-align:start;font-size:28px;align-self:end}.words .a{justify-self:start;align-self:start;text-align:start}
+ .pat{grid-template-columns:minmax(0,1fr)}.pat .pic{order:-1}.pat .big{font-size:20px}
+ .q.im li{grid-template-columns:24px 78px minmax(0,1fr)}.q .pic{height:66px}.q .pic img{max-height:66px}
+ .match{grid-template-columns:minmax(0,1fr) 9% 100px}
+ .pair{grid-template-columns:minmax(0,1fr);}.pair .q li{height:50px}
+ #bar .btn{padding:6px 10px;font-size:15px}#bar .ar{width:46px;font-size:20px;padding:0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.scene{transform:translateZ(130px) rotateY(-8deg)}}
+</style>
+</head>
+<body>
+<main>
+ <nav aria-label="Mục lục"><h2>Mục lục</h2><div id="toc"></div></nav>
+ <div id="stage" aria-live="polite"></div>
+</main>
+<div id="bar"><div>
+ <button class="btn ar" id="prev" aria-label="Trang trước">◀</button>
+ <select id="jump" aria-label="Chọn trang"></select>
+ <button class="btn" id="cov">Che đáp án</button>
+ <button class="btn ar" id="next" aria-label="Trang sau">▶</button>
+</div></div>
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+const im=(f,alt)=>`<div class="pic"><img src="img/${f}.webp" alt="${esc(alt)}"></div>`;
+// ô đáp án: t = chữ hiện ra, say = câu tiếng Anh đọc lên
+const A=(t,say=t,k='')=>`<button class="a" data-say="${esc(say)}" data-k="${k}"><span>${t}</span><i>?</i></button>`;
+const S=(t,h=t)=>`<button class="say" data-say="${esc(t)}">${h}</button>`;
+const list=(rows,cls='')=>`<ol class="q ${cls}">${rows.map((r,i)=>`<li><b class="n">${i+1}.</b>${r}</li>`).join('')}</ol>`;
+const tiles=s=>`<div class="tiles">${s.split(' / ').map(x=>`<span>${x}</span>`).join('')}</div>`;
+const page=(h,lead,body)=>`<h2>${h}</h2><p class="lead">${lead}</p>${body}`;
+const road='<svg viewBox="0 0 150 110" width="150" role="img" aria-label="Con đường"><rect width="150" height="110" rx="12" fill="#9bd8f7"/><path d="M0 52Q40 30 80 48T150 44V98a12 12 0 0 1-12 12H12A12 12 0 0 1 0 98Z" fill="#6fbf3f"/><path d="M68 47Q100 62 66 76Q44 88 34 110H112Q104 90 104 78Q112 58 80 47Z" fill="#59636e"/><path d="M75 52Q90 62 84 74M80 82Q72 92 72 106" fill="none" stroke="#fff" stroke-width="3.5" stroke-dasharray="9 7"/><circle cx="22" cy="46" r="13" fill="#2f8f3a"/><path d="M20 56h4v14h-4z" fill="#7a4a22"/><circle cx="130" cy="42" r="11" fill="#2f8f3a"/><path d="M128 50h4v12h-4z" fill="#7a4a22"/></svg>';
+const square='<svg viewBox="0 0 110 110" width="104" role="img" aria-label="Hình vuông"><path d="M12 12H98V98H12Z" fill="#2f86e0" stroke="#14385f" stroke-width="4"/></svg>';
+// từ: [chữ, nghĩa, tranh]
+const U=[
+['At my birthday party','p',[['pasta','Mì Ý / mì ống','l1'],['popcorn','Bỏng ngô / bắp rang bơ','mJ'],['pizza','Bánh pizza','s1']],['The popcorn is yummy.'],'The + [Món ăn] + is yummy:','Món ... rất ngon.',['The pizza is yummy.','The pasta is yummy.'],'d9'],
+['In the backyard','k',[['kite','Cái diều','kite'],['bike','Xe đạp','mB'],['kitten','Mèo con','s9']],['Is she flying a kite?',"– Yes, she is. / No, she isn't."],'Is he/she + V-ing + a/an + [Đồ vật/con vật]?','Có phải cô ấy/cậu ấy đang...? – Đúng vậy. / Không phải.',['Is he riding a bike? – Yes, he is.',"Is she playing with a kitten? – No, she isn't."],'d10'],
+['At the seaside','s',[['sail','Cánh buồm / thuyền buồm','d3'],['sand','Bãi cát','l3'],['sea','Biển / biển cả','t7']],["Let's look at the sea!"],"Let's look at the + [Danh từ]!",'Chúng ta hãy cùng ngắm/nhìn...!',["Let's look at the sail!","Let's look at the sand!"],'d3'],
+['In the countryside','r',[['rainbow','Cầu vồng','t2'],['river','Dòng sông','mG'],['road','Con đường',road]],['What can you see?','– I can see a rainbow.'],'What can you see? – I can see a/an + [Danh từ]:','Bạn nhìn thấy gì? – Mình thấy...',['I can see a river.','I can see a road.'],'d11'],
+['In the classroom','q',[['question','Câu hỏi','d5'],['square','Hình vuông',square],['quiz','Bài kiểm tra ngắn / đố vui','l10']],["What's he doing?","– He's doing a quiz."],"What's he/she doing? – He's/She's + V-ing...:",'Cậu ấy/Cô ấy đang làm gì? – Cậu ấy/Cô ấy đang...',["What's she doing? – She's colouring a square.","He's answering a question."],'d12'],
+['On the farm','x',[['box','Cái hộp / cái thùng','mF'],['fox','Con cáo','mE'],['ox','Con bò đực','mI']],['Is there a fox?',"– Yes, there is. / No, there isn't."],"Is there a/an + [Danh từ]? – Yes, there is. / No, there isn't:",'Có một... ở đó phải không? – Đúng vậy. / Không phải.',['Is there an ox? – Yes, there is.',"Is there a box? – No, there isn't."],'d6'],
+['In the kitchen','j',[['juice','Nước ép trái cây','mH'],['jelly','Thạch / mứt rau câu','mC'],['jam','Mứt hoa quả','t6']],['Pass me the jam, please.','– Here you are.'],'Pass me the + [Đồ ăn], please. – Here you are:','Làm ơn đưa giúp mình... – Của bạn đây.',['Pass me the juice, please. – Here you are.','Pass me the jelly, please.'],'d7'],
+['In the village','v',[['village','Ngôi làng / làng quê','mD'],['van','Xe tải nhỏ / xe bán tải','l7'],['volleyball','Quả bóng chuyền','mA']],['Can you draw a van?',"– Yes, I can. / No, I can't."],"Can you draw a/an + [Đồ vật]? – Yes, I can. / No, I can't:",'Bạn có thể vẽ một... không? – Có, mình có thể. / Không.',['Can you draw a volleyball? – Yes, I can.',"Can you draw a village? – No, I can't."],'d8']];
+const P=[['bia','Bìa',`<h1>Ôn tập Tiếng Anh 2</h1>
+<div class="scene" aria-hidden="true"><div class="floor"></div>
+<img src="img/c-scene.webp" alt="" style="width:74%;left:13%;bottom:12%;transform:translateZ(-50px)">
+<img src="img/c-van.webp" alt="" style="width:33%;left:0;bottom:4%;transform:translateZ(30px)">
+<img src="img/c-popcorn.webp" alt="" style="width:21%;right:3%;bottom:14%;transform:translateZ(45px)">
+<img src="img/c-fox.webp" alt="" style="width:33%;left:34%;bottom:3%;transform:translateZ(70px)">
+<img src="img/c-ball.webp" alt="" style="width:16%;right:12%;bottom:1%;transform:translateZ(90px)"></div>
+<p>Học kì I, năm học 2026–2027. Từ vựng, mẫu câu Unit 1 – Unit 8 và bài tập có đáp án.</p>
+<button class="btn go" id="go">Mở vở</button>`]];
+U.forEach((u,i)=>{const hi=w=>w.replace(new RegExp(u[1],'g'),`<b>${u[1]}</b>`);
+P.push(['unit-'+(i+1),`Unit ${i+1}: ${u[0]}`,page(`Unit ${i+1}: ${u[0]}`,`Âm <b>${u[1].toUpperCase()+u[1]}</b>. Chạm vào chữ tiếng Anh để nghe đọc.`,
+`<ul class="words">${u[2].map(w=>`<li><div class="pic">${w[2][0]=='<'?w[2]:`<img src="img/${w[2]}.webp" alt="${w[1]}">`}</div>${S(w[0],hi(w[0]))}${A(w[1],w[0])}</li>`).join('')}</ul>
+<div class="pat"><div><h3>Mẫu câu</h3><div class="big">${u[3].map(x=>S(x)).join('')}</div><p class="use">${u[4]}<br>${u[5]}</p><h3>Ví dụ mở rộng</h3><div class="eg">${u[6].map(x=>S(x)).join('')}</div></div>${im(u[7],u[3][0])}</div>`)])});
+// Reading 1: thứ tự tranh cột B đúng như trong tài liệu
+const M=[['Is she flying a kite?','b'],['I can see a rainbow.','d'],["What's she doing? She's colouring a square.",'e'],['Pass me the jelly, please.','a'],['Can you draw a volleyball?','c']];
+const col=['#c8102e','#0b62a8','#2f8f3a','#b35a00','#8a2f9e'];
+P.push(['reading-1','Reading: Nối câu với tranh',page('Look, read and match.','Em hãy đọc các câu/cụm từ ở Cột A và nối với tranh tương ứng ở Cột B.',
+`<div class="match"><ol class="l">${M.map((m,i)=>`<li>${S(m[0],`${i+1}. ${m[0]}`)}${A(`${i+1} - ${m[1]}`,m[0],'m'+i)}</li>`).join('')}</ol>
+<svg viewBox="0 0 100 500" preserveAspectRatio="none" aria-hidden="true">${M.map((m,i)=>`<line id="m${i}" x1="0" y1="${i*100+50}" x2="100" y2="${'abcde'.indexOf(m[1])*100+50}" stroke="${col[i]}"/>`).join('')}</svg>
+<ol class="r">${[['d13','Thạch'],['d10','Bạn gái thả diều'],['d14','Quả bóng chuyền'],['d11','Cầu vồng'],['d12','Bạn gái tô màu hình vuông']].map((p,i)=>`<li><b>${'abcde'[i]}</b><img src="img/${p[0]}.webp" alt="${p[1]}"></li>`).join('')}</ol></div>
+<p class="note">Trong đề, tranh ở Cột B không có chữ cái. Vở này đánh a, b, c, d, e theo thứ tự tranh từ trên xuống.</p>`)]);
+P.push(['reading-2','Reading: Yes hoặc No',page('Look, read and write Yes or No.','Em hãy đọc câu và nhìn tranh. Điền Yes nếu đúng hoặc No nếu sai.',
+`<p>Example: The popcorn is yummy. <b>Yes</b></p>`+list([['Is he riding a bike?','d15','Yes','Tranh vẽ bạn trai đang đi xe đạp (bike).'],['I can see a road.','d16','No','Tranh vẽ dòng sông (river), không phải con đường (road).'],['Is there a box?','d17','Yes','Tranh vẽ cái hộp (box).'],['Pass me the juice, please.','d13','No','Tranh vẽ thạch (jelly), không phải nước ép (juice).'],['Can you draw a van?','d18','Yes','Tranh vẽ xe tải nhỏ (van).']].map(r=>`${im(r[1],'Tranh gợi ý')}<div>${S(r[0])}<br>${A(r[2])} <small class="why">${r[3]}</small></div>`),'im'))]);
+const slot=(t,a)=>t.replace(/_(\S?)/,(m,c)=>`<span style="white-space:nowrap">${a}${c}</span>`);
+const fill=(rows)=>rows.map(r=>{const full=r[1].replace('_',r[2]);return `${im(r[0],'Tranh gợi ý')}<div>${slot(r[1],A(r[2],full))}</div>`});
+P.push(['writing-1','Writing 1: Chọn từ điền vào chỗ trống',page('Part 1. Look, choose and write.','Em hãy chọn từ thích hợp trong khung để viết vào chỗ trống.',
+`<div class="bank">${['kite','river','ox','jam','village'].map(x=>`<span>${x}</span>`).join('')}</div>`+list(fill([['d10','Is she flying a _?','kite'],['d16','What can you see? I can see a _.','river'],['d19','Is there an _? Yes, there is.','ox'],['d20','Pass me the _, please.','jam'],['d21','Can you draw a _?','village']]),'im'))]);
+P.push(['writing-2','Writing 2: Sắp xếp chữ cái',page('Part 2. Reorder the letters to make correct words.','Em hãy sắp xếp các chữ cái thành từ đúng. Example: p / i / z / z / a → <b>pizza</b>',
+list([['a / t / p / s / a','pasta'],['k / i / t / e','kite'],['d / a / n / s','sand'],['o / f / x','fox'],['u / z / i / q','quiz'],['a / v / n','van']].map(r=>`<div>${tiles(r[0])}${A(r[1])}</div>`)))]);
+P.push(['writing-3','Writing 3: Sắp xếp từ thành câu',page('Part 3. Reorder the words to make complete sentences.','Em hãy sắp xếp các từ thành câu hoàn chỉnh.',
+list([['pizza / The / yummy / is / .','The pizza is yummy.'],["look / sea / Let's / at / the / !","Let's look at the sea!"],['can / see / I / rainbow / a / .','I can see a rainbow.'],["he / What's / doing / ?","What's he doing?"],['there / Is / a / fox / ?','Is there a fox?'],['draw / Can / a / volleyball / you / ?','Can you draw a volleyball?']].map(r=>`<div>${tiles(r[0])}${A(r[1])}</div>`)))]);
+P.push(['vocabulary-3','Vocabulary, Task 3: Match',page('Vocabulary. Task 3. Match.','Match the words with the pictures. Write the correct letter.',
+`<div class="pair">${list([['box','F'],['ox','I'],['juice','H'],['volleyball','A'],['popcorn','J'],['village','D'],['river','G'],['bike','B'],['fox','E'],['jelly','C']].map(r=>`${S(r[0])}${A(r[1],r[0])}`))}<ol class="pics">${[...'ABCDEFGHIJ'].map(c=>`<li>${c}<img src="img/m${c}.webp" alt="Tranh ${c}"></li>`).join('')}</ol></div>`)]);
+P.push(['grammar-4','Grammar, Task 4: Câu trả lời ngắn',page('Grammar. Task 4. Complete the short answers.','Write the missing word or words.',
+list([['Is she flying a kite? Yes, she _.','is'],['Is he doing a quiz? No, he _.',"isn't"],['Can you draw a van? Yes, I _.','can'],['Can she see the sea? No, she _.',"can't"],['Is there a fox? Yes, there _.','is'],['Is there a river? No, there _.',"isn't"],['Is the popcorn yummy? Yes, it _.','is'],['Is the kitten in the box? No, it _.',"isn't"],['Can you see a rainbow? Yes, I _.','can'],['Can he pass the jam? No, he _.',"can't"]].map(r=>`<div>${slot(r[0],A(r[1],r[0].replace('_',r[1])))}</div>`))+`<p class="note">Yes đi với is / can. No đi với isn't (= is not) / can't (= cannot).</p>`)]);
+P.push(['grammar-5','Grammar, Task 5: Nhìn tranh trả lời',page('Grammar. Task 5. Look and answer.','Read the questions, look at the pictures and write the answers.',
+list([['Is she flying a kite?','Yes, she is.'],['What can you see?','I can see a rainbow.'],['Is there a fox?','Yes, there is.'],['Can you draw a van?','Yes, I can.'],["What's he doing?","He's doing a quiz."],['What is it?',"It's jam."],['What can you see?','I can see the sea.'],['Is there an ox in the box?','Yes, there is.'],['Is the pizza yummy?','Yes, it is.'],['What is yummy?','The popcorn is yummy.']].map((r,i)=>`${im('t'+(i+1),'Tranh câu '+(i+1))}<div>${S(r[0])}<br>${A(r[1])}</div>`),'im')+`<p class="note">Câu 4 hỏi về khả năng của em, nên nếu không vẽ được, em trả lời No, I can't. cũng đúng.</p>`)]);
+P.push(['grammar-2','Grammar, Task 2: Sắp xếp từ',page('Grammar. Task 2. Put the words in order.','Rearrange the words to make correct sentences.',
+list([['yummy / The / pizza / is','The pizza is yummy.'],['flying / she / Is / a / kite','Is she flying a kite?'],["the / look / Let's / at / sea","Let's look at the sea!"],['rainbow / a / see / can / I','I can see a rainbow.'],['a / doing / he / is / quiz','He is doing a quiz.'],['there / a / Is / fox','Is there a fox?'],['the / me / please / Pass / jam','Pass me the jam, please.'],['van / Can / a / draw / you','Can you draw a van?'],['there / a / in / box / is / the / kitten','There is a kitten in the box.'],['river / I / a / can / see','I can see a river.']].map((r,i)=>`${im('s'+(i+1),'Tranh câu '+(i+1))}<div>${tiles(r[0])}${A(r[1])}</div>`),'im'))]);
+P.push(['vocabulary-7','Vocabulary, Task 7: Sắp xếp chữ cái',page('Vocabulary. Task 7. Put the letters in order.','Rearrange the letters and write the words.',
+list([['ataps','pasta'],['ekib','bike'],['ndas','sand'],['vreir','river'],['xob','box'],['mja','jam'],['nav','van'],['ofx','fox'],['aes','sea'],['ziuq','quiz']].map((r,i)=>`${im('l'+(i+1),'Tranh câu '+(i+1))}<div>${tiles(r[0])}${A(r[1])}</div>`),'im'))]);
+
+const stage=$('stage'), calm=matchMedia('(prefers-reduced-motion:reduce)');
+let cur=-1, covered=false, busy=[];
+try{covered=localStorage.getItem('ta2-che')==='1'}catch(e){}
+$('jump').innerHTML=P.map((p,i)=>`<option value="${i}">${i?i+'. ':''}${p[1]}</option>`).join('');
+$('toc').innerHTML=P.map((p,i)=>`<button data-i="${i}">${p[1]}</button>`).join('');
+const mark=(b,h)=>{b.classList.toggle('hid',h);h?b.setAttribute('aria-label','Mở đáp án'):b.removeAttribute('aria-label');
+ const l=b.dataset.k&&$(b.dataset.k);if(l)l.style.opacity=h?0:1;
+ const w=b.parentNode.querySelector('.why');if(w)w.style.visibility=h?'hidden':''};
+const cover=()=>{stage.querySelectorAll('.sheet:not(.out) .a').forEach(b=>mark(b,covered));$('cov').textContent=covered?'Hiện đáp án':'Che đáp án'};
+const flip=(el,a,b,end)=>{const m=el.animate([{transform:`rotateY(${a}deg)`},{transform:`rotateY(${b}deg)`}],{duration:850,easing:'cubic-bezier(.45,.05,.3,1)'});busy.push(m);m.onfinish=m.oncancel=end};
+function show(i,quiet){
+ i=Math.max(0,Math.min(P.length-1,i));if(i===cur)return;
+ busy.splice(0).forEach(m=>m.cancel());stage.querySelectorAll('.out').forEach(e=>e.remove());
+ const old=stage.querySelector('.sheet'),fwd=i>cur,s=document.createElement('div');
+ s.className='sheet';s.innerHTML=`<div class="page${i?'':' cover'}">${P[i][2]}</div><div class="bk"></div>`;
+ stage.append(s);
+ if(old){old.classList.add('out');old.inert=true;
+  if(calm.matches||quiet)old.remove();
+  else if(fwd){old.style.zIndex=2;flip(old,0,-180,()=>old.remove())}
+  else{s.style.zIndex=2;flip(s,-180,0,()=>{old.remove();s.style.zIndex=''})}}
+ cur=i;cover();
+ $('jump').value=i;$('prev').disabled=!i;$('next').disabled=i===P.length-1;
+ $('toc').querySelectorAll('button').forEach((b,k)=>k===i?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+ if(old)scrollTo(0,0);
+ if(location.hash.slice(1)!==P[i][0]&&(old||location.hash))try{location.replace('#'+P[i][0])}catch(e){}
+}
+const speak=t=>{const y=window.speechSynthesis;if(!y||!t)return;y.cancel();
+ const u=new SpeechSynthesisUtterance(t.replace(/[–]/g,'').replace(/ \/ /g,' '));u.lang='en-US';u.rate=.8;
+ const v=y.getVoices().find(v=>/^en[-_]US/i.test(v.lang))||y.getVoices().find(v=>/^en/i.test(v.lang));if(v)u.voice=v;y.speak(u)};
+stage.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='go')return show(1);
+ if(b.classList.contains('hid'))return mark(b,false);
+ speak(b.dataset.say)});
+$('prev').onclick=()=>show(cur-1);$('next').onclick=()=>show(cur+1);
+$('jump').onchange=e=>show(+e.target.value);
+$('toc').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+$('cov').onclick=()=>{covered=!covered;cover();try{localStorage.setItem('ta2-che',covered?'1':'0')}catch(e){}};
+addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+let sx,sy;
+stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+stage.addEventListener('touchend',e=>{const t=e.changedTouches[0],dx=t.clientX-sx;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(t.clientY-sy))show(cur+(dx<0?1:-1))},{passive:true});
+// nghiêng nhẹ theo chuột
+if(matchMedia('(hover:hover)').matches&&!calm.matches){
+ stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect();stage.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*5+'deg');stage.style.setProperty('--rx',(.5-e.clientY/innerHeight)*3+'deg')});
+ stage.addEventListener('pointerleave',()=>{stage.style.setProperty('--ry','0deg');stage.style.setProperty('--rx','0deg')});
+}
+const fromHash=()=>{const i=P.findIndex(p=>p[0]===location.hash.slice(1));return i<0?0:i};
+addEventListener('hashchange',()=>show(fromHash()));
+show(fromHash(),true);
+}
+</script>
+</body>
+</html>
