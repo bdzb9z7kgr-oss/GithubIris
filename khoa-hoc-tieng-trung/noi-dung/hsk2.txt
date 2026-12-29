@@ -1,0 +1,100 @@
+@我比他高|Tôi cao hơn anh ấy
+w:比=so với, hơn;更=càng, hơn nữa;一样=giống nhau;公斤=ki-lô-gam;米=mét;岁=tuổi;矮=thấp;长=dài;短=ngắn;胖=béo;瘦=gầy;年轻=trẻ;孩子=đứa trẻ, con;丈夫=chồng;妻子=vợ;聪明=thông minh;可爱=đáng yêu
+g:A 比 B + tính từ|So sánh hơn. Không dùng 很 trước tính từ.|我比他高。=Tôi cao hơn anh ấy.|今天比昨天冷一点儿。=Hôm nay lạnh hơn hôm qua một chút.
+g:A 没有 B + tính từ|So sánh không bằng.|我没有他高。=Tôi không cao bằng anh ấy.|这个没有那个贵。=Cái này không đắt bằng cái kia.
+d:A 你哥哥多高？=Anh trai bạn cao bao nhiêu?
+d:B 一米八，他比我高五公分。=Một mét tám, anh ấy cao hơn tôi năm xăng-ti-mét.
+d:A 他比你大几岁？=Anh ấy lớn hơn bạn mấy tuổi?
+d:B 大三岁。=Lớn hơn ba tuổi.
+d:A 你们长得一样吗？=Các bạn trông giống nhau không?
+d:B 不一样，他比我瘦。=Không giống nhau, anh ấy gầy hơn tôi.
+@你汉语说得真好|Bạn nói tiếng Hán thật tốt
+w:得=(trợ từ nối bổ ngữ);跑步=chạy bộ;游泳=bơi;打篮球=chơi bóng rổ;踢足球=đá bóng;运动=vận động, thể thao;跳舞=nhảy múa;教=dạy;练习=luyện tập;课=bài học, tiết học;考试=kỳ thi, thi;成绩=thành tích, điểm số;努力=nỗ lực;早=sớm;晚=muộn;错=sai;对=đúng
+g:Động từ + 得 + tính từ|Đánh giá hành động.|他跑得很快。=Anh ấy chạy rất nhanh.|她唱得不好。=Cô ấy hát không hay.
+g:Có tân ngữ thì đặt tân ngữ trước|Chủ ngữ + tân ngữ + động từ + 得 + tính từ.|你汉语说得真好！=Bạn tiếng Hán nói thật tốt!|他字写得很漂亮。=Anh ấy chữ viết rất đẹp.
+d:A 你汉语说得真好！=Bạn tiếng Hán nói thật tốt!
+d:B 哪里哪里，我说得还不快。=Đâu có đâu có, tôi nói còn chưa nhanh.
+d:A 你每天练习多长时间？=Bạn mỗi ngày luyện tập bao lâu?
+d:B 每天练习一个小时。=Mỗi ngày luyện tập một tiếng đồng hồ.
+d:A 考试考得怎么样？=Thi thế nào?
+d:B 成绩不错。=Thành tích không tệ.
+@我找到了|Tôi tìm thấy rồi
+w:找=tìm;完=xong, hết;懂得=hiểu được;已经=đã;还没=vẫn chưa;准备=chuẩn bị;作业=bài tập về nhà;题=câu hỏi, đề;报纸=báo giấy;铅笔=bút chì;手表=đồng hồ đeo tay;眼睛=mắt;忘=quên;告诉=nói cho biết;帮助=giúp đỡ;意思=ý nghĩa;清楚=rõ ràng
+g:Bổ ngữ kết quả|Động từ + 完 / 到 / 见 / 好 / 懂 / 错. Phủ định bằng 没.|我做完了。=Tôi làm xong rồi.|我没听懂。=Tôi nghe không hiểu.
+g:已经……了|Đã... rồi.|他已经走了。=Anh ấy đã đi rồi.|我已经准备好了。=Tôi đã chuẩn bị xong rồi.
+d:A 你在找什么？=Bạn đang tìm gì?
+d:B 我在找我的手表。=Tôi đang tìm đồng hồ đeo tay của tôi.
+d:A 找到了吗？=Tìm thấy chưa?
+d:B 还没找到。=Vẫn chưa tìm thấy.
+d:A 你看，在报纸下面！=Bạn nhìn, ở dưới tờ báo!
+d:B 找到了，谢谢你的帮助！=Tìm thấy rồi, cảm ơn sự giúp đỡ của bạn!
+@从这儿到机场远吗？|Từ đây đến sân bay xa không?
+w:从=từ;离=cách;远=xa;近=gần;往=về phía;拐=rẽ;地铁=tàu điện ngầm;自行车=xe đạp;船=thuyền;票=vé;站=trạm, đứng;路口=ngã rẽ, giao lộ;宾馆=khách sạn;公里=ki-lô-mét;分钟=phút (khoảng thời gian);大概=khoảng, đại khái;一直=thẳng, luôn luôn;到达=đến nơi
+g:从……到……|Từ... đến... (nơi chốn hoặc thời gian).|从八点到十点上课。=Từ 8 giờ đến 10 giờ vào học.|从我家到学校很近。=Từ nhà tôi đến trường rất gần.
+g:A 离 B + 远/近|Nói khoảng cách.|机场离这儿很远。=Sân bay cách đây rất xa.|我家离公司两公里。=Nhà tôi cách công ty hai ki-lô-mét.
+d:A 请问，从这儿到机场远吗？=Xin hỏi, từ đây đến sân bay xa không?
+d:B 有点儿远，大概二十公里。=Hơi xa, khoảng 20 ki-lô-mét.
+d:A 地铁站怎么走？=Trạm tàu điện ngầm đi như thế nào?
+d:B 一直往前走，到路口往左拐。=Đi thẳng về phía trước, đến giao lộ rẽ về bên trái.
+d:A 要走多长时间？=Cần đi bao lâu?
+d:B 十分钟。=Mười phút.
+@要下雨了|Sắp mưa rồi
+w:要……了=sắp... rồi;快要=sắp;春天=mùa xuân;夏天=mùa hè;秋天=mùa thu;冬天=mùa đông;阴天=trời âm u;晴天=trời nắng;云=mây;变=thay đổi, trở nên;旅游=du lịch;希望=hy vọng;虽然=tuy rằng;但是=nhưng;可是=nhưng mà;回来=trở về;雪=tuyết;新年=năm mới
+g:要 / 快要 / 就要……了|Việc sắp xảy ra. Có mốc thời gian cụ thể thì dùng 就要.|要下雨了。=Sắp mưa rồi.|他明天就要回来了。=Anh ấy ngày mai sắp trở về rồi.
+g:虽然……但是……|Tuy... nhưng...|虽然很累，但是很高兴。=Tuy rất mệt, nhưng rất vui.|虽然下雨，但是他来了。=Tuy mưa, nhưng anh ấy đến rồi.
+d:A 天阴了，要下雨了。=Trời âm u rồi, sắp mưa rồi.
+d:B 我们快回家吧。=Chúng ta nhanh về nhà đi.
+d:A 新年快要到了，你去旅游吗？=Năm mới sắp đến rồi, bạn đi du lịch không?
+d:B 虽然很想去，但是没有时间。=Tuy rất muốn đi, nhưng không có thời gian.
+d:A 春天去吧，春天天气好。=Mùa xuân đi nhé, mùa xuân thời tiết tốt.
+d:B 希望春天能去！=Hy vọng mùa xuân có thể đi!
+@门开着呢|Cửa đang mở
+w:着=đang (trợ từ trạng thái);拿=cầm, lấy;站着=đang đứng;笑=cười;穿着=đang mặc;红=đỏ;白=trắng;黑=đen;蓝=xanh lam;颜色=màu sắc;裤子=quần;鞋=giày;帽子=mũ;件=chiếc (áo), việc;条=chiếc (vật dài);双=đôi;送=tặng, tiễn;开=mở
+g:Động từ + 着|Trạng thái kéo dài.|门开着。=Cửa đang mở.|他笑着说。=Anh ấy cười nói.
+g:Lượng từ quần áo|件 cho áo, 条 cho quần/váy, 双 cho giày/tất.|一件衣服=một chiếc áo|一双鞋=một đôi giày
+d:A 穿着红衣服的人是谁？=Người đang mặc áo đỏ là ai?
+d:B 是我们的新老师。=Là giáo viên mới của chúng ta.
+d:A 她手里拿着什么？=Trong tay cô ấy đang cầm gì?
+d:B 拿着一本书。=Đang cầm một quyển sách.
+d:A 这双黑鞋是你的吗？=Đôi giày đen này là của bạn không?
+d:B 是，是朋友送给我的。=Phải, là bạn tặng cho tôi.
+@别着急|Đừng sốt ruột
+w:别=đừng;着急=sốt ruột;可以=có thể, được phép;应该=nên;让=để, bảo, khiến;迟到=đến muộn;抽烟=hút thuốc;小心=cẩn thận;注意=chú ý;问题=vấn đề, câu hỏi;需要=cần;洗=rửa, giặt;介绍=giới thiệu;服务员=nhân viên phục vụ;再=lại, nữa (chưa xảy ra);又=lại (đã xảy ra);当然=đương nhiên
+g:别 / 不要 + động từ|Khuyên ngăn, cấm.|别着急！=Đừng sốt ruột!|不要在这儿抽烟。=Đừng hút thuốc ở đây.
+g:再 và 又|再: lặp lại trong tương lai. 又: đã lặp lại.|请再说一次。=Xin nói lại một lần nữa.|他又迟到了。=Anh ấy lại đến muộn rồi.
+d:A 对不起，我又迟到了。=Xin lỗi, tôi lại đến muộn rồi.
+d:B 别着急，还没开始。=Đừng sốt ruột, vẫn chưa bắt đầu.
+d:A 我可以坐这儿吗？=Tôi có thể ngồi đây không?
+d:B 当然可以。=Đương nhiên có thể.
+d:A 明天我应该几点来？=Ngày mai tôi nên mấy giờ đến?
+d:B 八点，别再迟到了。=Tám giờ, đừng đến muộn nữa.
+@这是我买的|Đây là tôi mua
+w:是……的=(nhấn mạnh thời gian, nơi, cách thức);网上=trên mạng;打折=giảm giá;刷卡=quẹt thẻ;现金=tiền mặt;超市=siêu thị;西瓜=dưa hấu;羊肉=thịt cừu;牛肉=thịt bò;鱼=cá;糖=đường, kẹo;千=nghìn;万=mười nghìn, vạn;一共=tổng cộng;零钱=tiền lẻ;种=loại;质量=chất lượng
+g:是……的|Nhấn mạnh khi nào, ở đâu, bằng cách nào của việc đã xảy ra.|我是昨天来的。=Tôi là hôm qua đến.|这是在网上买的。=Cái này là mua ở trên mạng.
+g:万 là mười nghìn|Số lớn đếm theo nhóm bốn chữ số.|一万=mười nghìn|十万=một trăm nghìn
+d:A 你的手机是在哪儿买的？=Điện thoại của bạn là mua ở đâu?
+d:B 是在网上买的。=Là mua ở trên mạng.
+d:A 多少钱？=Bao nhiêu tiền?
+d:B 打折以后两千块。=Sau khi giảm giá hai nghìn tệ.
+d:A 质量怎么样？=Chất lượng thế nào?
+d:B 质量很好，也不贵。=Chất lượng rất tốt, cũng không đắt.
+@我学了一年汉语|Tôi đã học một năm tiếng Hán
+w:时间=thời gian;久=lâu;就=thì, liền, ngay;才=mới;一会儿=một lát;刚才=vừa nãy;有时候=có lúc;常常=thường xuyên;正常=bình thường;周末=cuối tuần;爬山=leo núi;有意思=thú vị;一下=một chút, một cái;进步=tiến bộ;经常=thường xuyên, hay;外国=nước ngoài;班=lớp
+g:Bổ ngữ thời lượng|Động từ + 了 + khoảng thời gian + tân ngữ.|我学了一年汉语。=Tôi đã học một năm tiếng Hán.|他睡了八个小时。=Anh ấy đã ngủ tám tiếng đồng hồ.
+g:就 và 才|就: sớm, nhanh hơn dự kiến. 才: muộn, chậm hơn dự kiến.|他六点就起床了。=Anh ấy 6 giờ đã dậy rồi.|他十点才起床。=Anh ấy 10 giờ mới dậy.
+d:A 你学汉语学了多久？=Bạn học tiếng Hán học bao lâu rồi?
+d:B 学了一年了。=Học một năm rồi.
+d:A 周末你常常做什么？=Cuối tuần bạn thường xuyên làm gì?
+d:B 有时候看书，有时候爬山。=Có lúc đọc sách, có lúc leo núi.
+d:A 爬山有意思吗？=Leo núi thú vị không?
+d:B 很有意思，我们一起去吧！=Rất thú vị, chúng ta cùng nhau đi nhé!
+@祝你成功|Chúc bạn thành công
+w:祝=chúc;成功=thành công;快乐=vui vẻ;礼物=món quà;一定=nhất định;如果=nếu;的话=nếu như (đứng cuối vế);打算=dự định;决定=quyết định;参加=tham gia;欢迎=hoan nghênh;客人=khách;蛋糕=bánh ngọt;过年=ăn tết;红包=lì xì;机会=cơ hội;健康=khoẻ mạnh
+g:如果……就……|Nếu... thì...|如果下雨，我就不去。=Nếu mưa, tôi thì không đi.|如果你有时间，就来我家吧。=Nếu bạn có thời gian, thì đến nhà tôi nhé.
+g:祝 + người + lời chúc|Không thêm động từ khác.|祝你生日快乐！=Chúc bạn sinh nhật vui vẻ!|祝你们身体健康！=Chúc các bạn cơ thể khoẻ mạnh!
+d:A 祝你生日快乐！这是礼物。=Chúc bạn sinh nhật vui vẻ! Đây là món quà.
+d:B 谢谢！欢迎你来我家。=Cảm ơn! Hoan nghênh bạn đến nhà tôi.
+d:A 你明年有什么打算？=Bạn năm sau có dự định gì?
+d:B 如果有机会，我就去中国学习。=Nếu có cơ hội, tôi thì đi Trung Quốc học tập.
+d:A 太好了，祝你成功！=Tốt quá, chúc bạn thành công!
+d:B 我一定努力！=Tôi nhất định nỗ lực!

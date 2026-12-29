@@ -1,0 +1,60 @@
+@学术写作|Viết học thuật
+w:论文=luận văn;论点=luận điểm;论证=luận chứng;文献=văn hiến, tài liệu tham khảo;引用=trích dẫn;摘要=tóm tắt;假设=giả thiết;数据=dữ liệu, số liệu;严谨=chặt chẽ, nghiêm cẩn;客观=khách quan;综上所述=tóm lại những điều trên;阐述=trình bày;局限=hạn chế;探讨=nghiên cứu thảo luận
+g:Khung bài luận|提出问题 (nêu vấn đề) → 分析问题 (phân tích) → 解决问题 (giải quyết). Kết bài bằng 综上所述.|本文旨在探讨语言与文化的关系。=Bài này nhằm nghiên cứu thảo luận quan hệ của ngôn ngữ và văn hoá.|综上所述，该假设成立。=Tóm lại những điều trên, giả thiết này thành lập.
+g:Từ văn viết|该 = 这个, 其 = 他/它的, 之 = 的, 均 = 都, 则 = 就.|该方法及其效果=phương pháp này và hiệu quả của nó|结果均符合要求。=Kết quả đều phù hợp yêu cầu.
+d:A 教授，我的论文还有哪些问题？=Giáo sư, luận văn của tôi còn những vấn đề nào?
+d:B 论点明确，但是论证不够严谨。=Luận điểm rõ ràng, nhưng luận chứng không đủ chặt chẽ.
+d:A 是数据不够吗？=Là dữ liệu không đủ à?
+d:B 数据够了，但要说明研究的局限。=Dữ liệu đủ rồi, nhưng phải nói rõ hạn chế của nghiên cứu.
+d:A 引用的文献需要补充吗？=Tài liệu tham khảo trích dẫn cần bổ sung không?
+d:B 需要，最好引用近五年的文献。=Cần, tốt nhất trích dẫn tài liệu năm năm gần đây.
+@翻译的艺术|Nghệ thuật dịch
+w:口译=phiên dịch nói;笔译=biên dịch;原文=nguyên văn;译文=bản dịch;忠实=trung thực, trung thành;通顺=trôi chảy;直译=dịch thẳng, dịch sát chữ;意译=dịch thoát ý;语境=ngữ cảnh;歧义=nghĩa mơ hồ, đa nghĩa;术语=thuật ngữ;斟酌=cân nhắc;对应=đối ứng, tương ứng;同声传译=phiên dịch song song
+g:Trật tự định ngữ Trung – Việt|Định ngữ tiếng Trung đứng trước danh từ, tiếng Việt đứng sau.|昨天买的红色衣服=quần áo màu đỏ mua hôm qua|公司新来的翻译=phiên dịch mới đến của công ty
+g:Dịch câu 把 và 被|把 → động từ + tân ngữ hoặc "đem". 被 → "bị" (xấu) hoặc "được" (tốt).|他被公司表扬了。=Anh ấy được công ty khen ngợi rồi.|他被老板批评了。=Anh ấy bị ông chủ phê bình rồi.
+d:A 翻译最难的是什么？=Phiên dịch khó nhất là gì?
+d:B 既要忠实原文，又要译文通顺。=Vừa phải trung thành nguyên văn, vừa phải bản dịch trôi chảy.
+d:A 遇到有歧义的句子怎么办？=Gặp phải câu có nghĩa mơ hồ thì làm sao?
+d:B 要看语境，仔细斟酌每个词。=Phải xem ngữ cảnh, tỉ mỉ cân nhắc mỗi từ.
+d:A 口译和笔译，你更喜欢哪个？=Phiên dịch nói và biên dịch, bạn thích cái nào hơn?
+d:B 笔译，因为有时间查术语。=Biên dịch, bởi vì có thời gian tra thuật ngữ.
+@社会变迁|Sự biến đổi của xã hội
+w:变迁=biến đổi;人口=dân số;老龄化=già hoá;城镇化=đô thị hoá;就业=việc làm;贫富=giàu nghèo;保障=bảo đảm;福利=phúc lợi;阶层=tầng lớp;流动=lưu động;缓解=làm dịu, giảm bớt;面临=đứng trước;改革=cải cách;弱势群体=nhóm yếu thế
+g:鉴于……|Xét thấy...|鉴于人口老龄化，必须改革制度。=Xét thấy dân số già hoá, phải cải cách chế độ.|鉴于情况特殊，我们推迟会议。=Xét thấy tình hình đặc biệt, chúng tôi hoãn lại cuộc họp.
+g:不容 + động từ|Không cho phép (trang trọng).|这个问题不容忽视。=Vấn đề này không cho phép xem nhẹ.|情况紧急，不容犹豫。=Tình hình khẩn cấp, không cho phép do dự.
+d:A 很多国家都面临人口老龄化的问题。=Rất nhiều quốc gia đều đứng trước vấn đề dân số già hoá.
+d:B 这会影响就业和社会保障。=Điều này sẽ ảnh hưởng việc làm và bảo đảm xã hội.
+d:A 有什么办法缓解吗？=Có cách gì làm dịu không?
+d:B 改革制度，提高老年人的福利。=Cải cách chế độ, nâng cao phúc lợi của người cao tuổi.
+d:A 弱势群体的问题也不容忽视。=Vấn đề của nhóm yếu thế cũng không cho phép xem nhẹ.
+d:B 没错，这需要全社会共同努力。=Không sai, điều này cần toàn xã hội cùng nhau nỗ lực.
+@哲学思考|Suy ngẫm triết học
+w:哲学=triết học;儒家=Nho gia;道家=Đạo gia;道德=đạo đức;仁爱=nhân ái;和谐=hài hoà;境界=cảnh giới;本质=bản chất;辩证=biện chứng;矛盾=mâu thuẫn;顺其自然=thuận theo tự nhiên;修养=tu dưỡng;真理=chân lý;领悟=lĩnh ngộ
+g:Cổ văn thường gặp|之 = 的 / đại từ; 乎 = 吗; 者 = người, kẻ; 而 = và, mà; 己 = bản thân.|己所不欲，勿施于人。=Điều mình không muốn, đừng làm cho người khác.|学而时习之，不亦说乎？=Học mà thường xuyên luyện tập điều đó, chẳng phải cũng vui sao?
+g:未必 / 未尝不……|未必: chưa chắc. 未尝不: chưa hẳn là không.|贵的未必好。=Đắt chưa chắc tốt.|这未尝不是好事。=Đây chưa hẳn không phải việc tốt.
+d:A 儒家思想的本质是什么？=Bản chất của tư tưởng Nho gia là gì?
+d:B 可以说是“仁爱”，强调人的道德修养。=Có thể nói là "nhân ái", nhấn mạnh tu dưỡng đạo đức của con người.
+d:A 道家呢？=Còn Đạo gia?
+d:B 道家主张顺其自然。=Đạo gia chủ trương thuận theo tự nhiên.
+d:A 这两种思想矛盾吗？=Hai loại tư tưởng này mâu thuẫn không?
+d:B 未必，很多人同时受到两种思想的影响。=Chưa chắc, rất nhiều người đồng thời chịu ảnh hưởng của hai loại tư tưởng.
+@演讲与辩论|Diễn thuyết và tranh biện
+w:演讲=diễn thuyết;辩论=tranh biện;说服=thuyết phục;反驳=phản bác;立场=lập trường;逻辑=logic;口才=tài ăn nói;即兴=ngẫu hứng, ứng khẩu;语气=ngữ khí, giọng điệu;打动=làm cảm động;共鸣=đồng cảm, cộng hưởng;言之有理=nói có lý;滔滔不绝=thao thao bất tuyệt;一针见血=nói trúng tim đen
+g:诚然……然而……|Đúng là... tuy nhiên... (nhượng bộ rồi phản bác).|诚然，钱很重要，然而健康更重要。=Đúng là tiền rất quan trọng, tuy nhiên sức khoẻ càng quan trọng.|诚然，他有错，然而责任不全在他。=Đúng là anh ấy có lỗi, tuy nhiên trách nhiệm không hoàn toàn ở anh ấy.
+g:何尝不……|Hỏi tu từ: nào đâu phải không...|我何尝不想回家？=Tôi nào đâu phải không muốn về nhà?|这何尝不是一种幸福？=Đây nào đâu phải không là một loại hạnh phúc?
+d:A 你的演讲真打动人！=Bài diễn thuyết của bạn thật làm cảm động người!
+d:B 谢谢，我准备了很久。=Cảm ơn, tôi đã chuẩn bị rất lâu.
+d:A 辩论的时候，怎么反驳对方？=Lúc tranh biện, phản bác đối phương thế nào?
+d:B 先听清对方的逻辑，再一针见血地指出问题。=Nghe rõ logic của đối phương trước, rồi nói trúng tim đen chỉ ra vấn đề.
+d:A 我口才不好，一紧张就忘词。=Tài ăn nói của tôi không tốt, vừa căng thẳng liền quên lời.
+d:B 滔滔不绝不等于有说服力，言之有理才重要。=Thao thao bất tuyệt không đồng nghĩa với có sức thuyết phục, nói có lý mới quan trọng.
+@学无止境|Học không có điểm dừng
+w:学无止境=học không có điểm dừng;循序渐进=tuần tự tiến dần;持之以恒=kiên trì bền bỉ;温故知新=ôn cũ biết mới;博大精深=rộng lớn tinh thâm;融会贯通=hiểu thấu thông suốt;潜移默化=thay đổi một cách vô tri vô giác;日积月累=tích tiểu thành đại (ngày tháng tích luỹ);母语=tiếng mẹ đẻ;思维=tư duy;地道=chuẩn bản ngữ;谦虚=khiêm tốn;自律=tự giác kỷ luật;造诣=trình độ, thành tựu
+g:Phân biệt từ gần nghĩa|So sánh ba điểm: phạm vi nghĩa, từ đi kèm, sắc thái trang trọng.|改善生活=cải thiện cuộc sống|改正错误=sửa chữa sai lầm|改进技术=cải tiến kỹ thuật
+g:唯有……方能……|Chỉ có... mới có thể... (= 只有……才能……, văn viết).|唯有持之以恒，方能成功。=Chỉ có kiên trì bền bỉ, mới có thể thành công.|唯有谦虚，方能进步。=Chỉ có khiêm tốn, mới có thể tiến bộ.
+d:A 学了这么多年，你觉得最重要的是什么？=Học nhiều năm như vậy, bạn cảm thấy quan trọng nhất là gì?
+d:B 循序渐进，持之以恒。=Tuần tự tiến dần, kiên trì bền bỉ.
+d:A 怎样才能说得更地道？=Làm sao mới có thể nói chuẩn bản ngữ hơn?
+d:B 多听多读，潜移默化地培养中文思维。=Nghe nhiều đọc nhiều, vô tri vô giác bồi dưỡng tư duy tiếng Trung.
+d:A 你已经达到很高的水平了！=Bạn đã đạt đến trình độ rất cao rồi!
+d:B 哪里，汉语博大精深，学无止境。=Đâu có, tiếng Hán rộng lớn tinh thâm, học không có điểm dừng.

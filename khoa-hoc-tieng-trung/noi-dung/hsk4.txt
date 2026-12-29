@@ -1,0 +1,80 @@
+@理想的工作|Công việc lý tưởng
+w:理想=lý tưởng;招聘=tuyển dụng;应聘=ứng tuyển;面试=phỏng vấn;简历=sơ yếu lý lịch;专业=chuyên ngành;能力=năng lực;收入=thu nhập;工资=tiền lương;压力=áp lực;适合=phù hợp;竞争=cạnh tranh;负责=phụ trách;积极=tích cực
+g:不仅……也/还/而且……|Không chỉ... cũng/còn...|他不仅有能力，而且很认真。=Anh ấy không chỉ có năng lực, mà còn rất nghiêm túc.|这份工作不仅收入高，压力也很大。=Công việc này không chỉ thu nhập cao, áp lực cũng rất lớn.
+g:适合 và 合适|适合 là động từ, có tân ngữ. 合适 là tính từ, không có tân ngữ.|这份工作适合你。=Công việc này phù hợp với bạn.|这件衣服很合适。=Chiếc áo này rất vừa.
+d:A 请介绍一下你自己。=Xin giới thiệu một chút về bản thân bạn.
+d:B 我的专业是经济，有三年工作经验。=Chuyên ngành của tôi là kinh tế, có ba năm kinh nghiệm làm việc.
+d:A 你为什么来我们公司应聘？=Bạn tại sao đến công ty chúng tôi ứng tuyển?
+d:B 我觉得这份工作很适合我。=Tôi cảm thấy công việc này rất phù hợp với tôi.
+d:A 我们的工作压力不小。=Áp lực công việc của chúng tôi không nhỏ.
+d:B 没关系，有压力才有进步。=Không sao, có áp lực mới có tiến bộ.
+@真正的友谊|Tình bạn chân chính
+w:友谊=tình bạn;真正=chân chính, thật sự;性格=tính cách;脾气=tính khí;幽默=hài hước;诚实=thành thật;信任=tín nhiệm, tin cậy;互相=lẫn nhau;尊重=tôn trọng;理解=thấu hiểu;误会=hiểu lầm;道歉=xin lỗi;原谅=tha thứ;缺点=khuyết điểm
+g:即使……也……|Cho dù... cũng... (giả thiết).|即使很忙，他也来帮我。=Cho dù rất bận, anh ấy cũng đến giúp tôi.|即使下雨，我们也去。=Cho dù mưa, chúng tôi cũng đi.
+g:难道|Câu hỏi phản vấn: lẽ nào.|难道你不知道吗？=Lẽ nào bạn không biết à?|难道他生气了？=Lẽ nào anh ấy tức giận rồi?
+d:A 你和小李怎么不说话了？=Bạn và Tiểu Lý sao không nói chuyện nữa?
+d:B 我们之间有点儿误会。=Giữa chúng tôi có chút hiểu lầm.
+d:A 难道你不想向他道歉吗？=Lẽ nào bạn không muốn xin lỗi anh ấy à?
+d:B 想，可是我不知道怎么说。=Muốn, nhưng mà tôi không biết nói thế nào.
+d:A 朋友之间要互相理解。=Giữa bạn bè cần thấu hiểu lẫn nhau.
+d:B 你说得对，我现在就去找他。=Bạn nói đúng, tôi bây giờ liền đi tìm anh ấy.
+@健康的生活|Cuộc sống khoẻ mạnh
+w:生活=cuộc sống;锻炼=rèn luyện;减肥=giảm cân;坚持=kiên trì;养成=hình thành (thói quen);规定=quy định;熬夜=thức khuya;咳嗽=ho;发烧=sốt;感冒=cảm cúm;打针=tiêm;效果=hiệu quả;营养=dinh dưỡng;恐怕=e rằng
+g:对……有好处 / 有影响|Có lợi / có ảnh hưởng đối với...|锻炼对身体有好处。=Rèn luyện đối với cơ thể có lợi.|熬夜对健康有影响。=Thức khuya đối với sức khoẻ có ảnh hưởng.
+g:只好|Đành phải, không còn cách khác.|没有车了，我只好走路回家。=Không còn xe nữa, tôi đành phải đi bộ về nhà.|他病了，只好请假。=Anh ấy bị ốm rồi, đành phải xin nghỉ.
+d:A 你咳嗽得很厉害，发烧了吗？=Bạn ho rất dữ, sốt rồi à?
+d:B 有点儿，恐怕是感冒了。=Hơi sốt, e rằng là cảm cúm rồi.
+d:A 是不是又熬夜了？=Có phải lại thức khuya rồi không?
+d:B 最近工作太多，只好晚睡。=Gần đây công việc quá nhiều, đành phải ngủ muộn.
+d:A 熬夜对身体没有好处，你应该坚持锻炼。=Thức khuya đối với cơ thể không có lợi, bạn nên kiên trì rèn luyện.
+d:B 好的，等病好了我就开始。=Được rồi, đợi khỏi bệnh rồi tôi liền bắt đầu.
+@网上购物|Mua sắm trên mạng
+w:购物=mua sắm;价格=giá cả;免费=miễn phí;顾客=khách hàng;售货员=nhân viên bán hàng;广告=quảng cáo;流行=thịnh hành;数量=số lượng;付款=thanh toán;退货=trả hàng;收到=nhận được;满=đủ, đầy;甚至=thậm chí;骗=lừa
+g:既……又……|Vừa... vừa...|网上购物既方便又便宜。=Mua sắm trên mạng vừa thuận tiện vừa rẻ.|她既聪明又努力。=Cô ấy vừa thông minh vừa nỗ lực.
+g:甚至|Nhấn mạnh mức độ cực đoan.|他忙得甚至没时间吃饭。=Anh ấy bận đến mức thậm chí không có thời gian ăn cơm.|这个字甚至老师也不认识。=Chữ này thậm chí giáo viên cũng không biết.
+d:A 这双鞋是在哪儿买的？=Đôi giày này là mua ở đâu?
+d:B 网上买的，既便宜又好看。=Mua trên mạng, vừa rẻ vừa đẹp.
+d:A 质量不好怎么办？=Chất lượng không tốt thì làm sao?
+d:B 七天以内可以免费退货。=Trong vòng bảy ngày có thể miễn phí trả hàng.
+d:A 你不怕被骗吗？=Bạn không sợ bị lừa à?
+d:B 收到以后再付款，不用担心。=Sau khi nhận được rồi mới thanh toán, không cần lo lắng.
+@说走就走的旅行|Chuyến đi nói đi là đi
+w:旅行=du lịch, chuyến đi;导游=hướng dẫn viên du lịch;风景=phong cảnh;景点=điểm tham quan;航班=chuyến bay;登机牌=thẻ lên máy bay;推迟=hoãn lại;提前=trước thời hạn;顺利=thuận lợi;堵车=tắc đường;高速公路=đường cao tốc;加油站=trạm xăng;地图=bản đồ;方向=phương hướng
+g:无论……都……|Bất kể... đều...|无论去哪儿，他都带着地图。=Bất kể đi đâu, anh ấy đều mang theo bản đồ.|无论天气怎么样，我们都出发。=Bất kể thời tiết thế nào, chúng tôi đều xuất phát.
+g:V 就 V|Nói làm là làm ngay.|说走就走！=Nói đi là đi!|想吃就吃。=Muốn ăn thì ăn.
+d:A 我们的航班推迟了两个小时。=Chuyến bay của chúng ta hoãn lại hai tiếng đồng hồ rồi.
+d:B 幸好我们没有提前出发。=May mà chúng ta không xuất phát trước.
+d:A 路上堵车吗？=Trên đường tắc đường không?
+d:B 高速公路上很顺利。=Trên đường cao tốc rất thuận lợi.
+d:A 到了以后，先去哪个景点？=Sau khi đến, đi điểm tham quan nào trước?
+d:B 听导游的吧，无论去哪儿都很漂亮。=Nghe hướng dẫn viên du lịch đi, bất kể đi đâu đều rất đẹp.
+@保护环境|Bảo vệ môi trường
+w:保护=bảo vệ;污染=ô nhiễm;空气=không khí;地球=trái đất;海洋=biển cả, đại dương;森林=rừng;塑料袋=túi ni lông;节约=tiết kiệm;浪费=lãng phí;减少=giảm bớt;增加=tăng thêm;温度=nhiệt độ;严重=nghiêm trọng;责任=trách nhiệm
+g:随着……|Theo sự thay đổi của...|随着经济的发展，污染越来越严重。=Theo sự phát triển của kinh tế, ô nhiễm càng ngày càng nghiêm trọng.|随着年龄的增加，他变了。=Theo sự tăng thêm của tuổi tác, anh ấy thay đổi rồi.
+g:由于……因此……|Do... vì vậy... (văn viết).|由于天气不好，因此航班推迟了。=Do thời tiết không tốt, vì vậy chuyến bay hoãn lại rồi.|由于不节约，水越来越少。=Do không tiết kiệm, nước càng ngày càng ít.
+d:A 最近空气污染很严重。=Gần đây ô nhiễm không khí rất nghiêm trọng.
+d:B 随着汽车的增加，污染也增加了。=Theo sự tăng thêm của ô tô, ô nhiễm cũng tăng thêm rồi.
+d:A 我们能做什么呢？=Chúng ta có thể làm gì?
+d:B 少开车，少用塑料袋。=Lái xe ít, dùng túi ni lông ít.
+d:A 还要节约用水，不能浪费。=Còn phải tiết kiệm dùng nước, không thể lãng phí.
+d:B 保护地球是每个人的责任。=Bảo vệ trái đất là trách nhiệm của mỗi người.
+@阅读的好处|Lợi ích của việc đọc
+w:阅读=đọc, đọc hiểu;小说=tiểu thuyết;作者=tác giả;内容=nội dung;文章=bài văn;语法=ngữ pháp;词语=từ ngữ;流利=lưu loát;翻译=dịch, phiên dịch;知识=kiến thức;丰富=phong phú;积累=tích luỹ;总结=tổng kết;好处=lợi ích
+g:通过……|Thông qua...|通过阅读，我积累了很多词语。=Thông qua việc đọc, tôi đã tích luỹ rất nhiều từ ngữ.|通过这次考试，我发现了自己的缺点。=Thông qua kỳ thi lần này, tôi đã phát hiện khuyết điểm của bản thân.
+g:尽管……但是……|Mặc dù... nhưng... (sự thật).|尽管很难，但是我没有放弃。=Mặc dù rất khó, nhưng tôi không từ bỏ.|尽管他很忙，但是每天都阅读。=Mặc dù anh ấy rất bận, nhưng mỗi ngày đều đọc.
+d:A 你汉语说得这么流利，怎么学的？=Bạn tiếng Hán nói lưu loát như vậy, học thế nào?
+d:B 我每天坚持阅读中文文章。=Tôi mỗi ngày kiên trì đọc bài văn tiếng Trung.
+d:A 有不认识的词语怎么办？=Có từ ngữ không biết thì làm sao?
+d:B 先猜意思，再查词典。=Đoán ý nghĩa trước, rồi tra từ điển.
+d:A 看小说对学语法有帮助吗？=Xem tiểu thuyết đối với học ngữ pháp có giúp đỡ không?
+d:B 有，还能积累丰富的知识。=Có, còn có thể tích luỹ kiến thức phong phú.
+@科技改变生活|Khoa học kỹ thuật thay đổi cuộc sống
+w:科技=khoa học kỹ thuật;技术=kỹ thuật;改变=thay đổi;互联网=mạng internet;信息=thông tin;密码=mật khẩu;交流=giao lưu, trao đổi;距离=khoảng cách;省=tiết kiệm, tỉnh;连=ngay cả, nối;使用=sử dụng;普遍=phổ biến;支持=ủng hộ, hỗ trợ;反对=phản đối
+g:连……也/都……|Ngay cả... cũng...|连孩子都会用手机。=Ngay cả trẻ con đều biết dùng điện thoại di động.|他连早饭也没吃。=Anh ấy ngay cả bữa sáng cũng không ăn.
+g:使 / 让 / 叫|Khiến cho. 使 dùng trong văn viết.|科技使生活更方便。=Khoa học kỹ thuật khiến cuộc sống càng thuận tiện.|这个消息让我很高兴。=Tin tức này khiến tôi rất vui.
+d:A 现在连我奶奶都会网上付款了。=Bây giờ ngay cả bà nội tôi đều biết thanh toán trên mạng rồi.
+d:B 是啊，互联网改变了我们的生活。=Đúng vậy, mạng internet đã thay đổi cuộc sống của chúng ta.
+d:A 可是大家见面交流少了。=Nhưng mà mọi người gặp mặt giao lưu ít rồi.
+d:B 你反对孩子使用手机吗？=Bạn phản đối trẻ con sử dụng điện thoại di động không?
+d:A 不反对，但是时间不能太长。=Không phản đối, nhưng thời gian không thể quá dài.
+d:B 我支持你的看法。=Tôi ủng hộ quan điểm của bạn.
