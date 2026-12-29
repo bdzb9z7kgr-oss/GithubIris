@@ -1,0 +1,170 @@
+@人生的选择|Lựa chọn của đời người
+w:人生=đời người;目标=mục tiêu;追求=theo đuổi;实现=thực hiện;梦想=ước mơ;勇气=dũng khí;犹豫=do dự;后悔=hối hận;把握=nắm bắt;命运=vận mệnh;奋斗=phấn đấu;失败=thất bại;教训=bài học (kinh nghiệm);珍惜=trân trọng
+g:与其……不如……|So với..., không bằng...; vế sau được chọn.|与其后悔，不如现在就开始。=So với hối hận, không bằng bây giờ liền bắt đầu.|与其等机会，不如自己找机会。=So với đợi cơ hội, không bằng tự mình tìm cơ hội.
+g:宁可……也不……|Thà... cũng không...; vế trước được chọn.|我宁可失败，也不放弃。=Tôi thà thất bại, cũng không từ bỏ.|他宁可走路，也不坐车。=Anh ấy thà đi bộ, cũng không đi xe.
+d:A 我想辞职去留学，可是有点儿犹豫。=Tôi muốn từ chức đi du học, nhưng mà hơi do dự.
+d:B 与其犹豫，不如试一试。=So với do dự, không bằng thử một lần.
+d:A 万一失败了怎么办？=Lỡ như thất bại rồi thì làm sao?
+d:B 失败也是宝贵的教训。=Thất bại cũng là bài học quý báu.
+d:A 你说得对，人生要追求自己的梦想。=Bạn nói đúng, đời người phải theo đuổi ước mơ của bản thân.
+d:B 珍惜机会，别让自己后悔！=Trân trọng cơ hội, đừng để bản thân hối hận!
+@传统与现代|Truyền thống và hiện đại
+w:传统=truyền thống;现代=hiện đại;风俗=phong tục;古代=cổ đại;建筑=kiến trúc;艺术=nghệ thuật;特色=đặc sắc;独特=độc đáo;象征=tượng trưng;吸引=thu hút;保存=bảo tồn, lưu giữ;价值=giá trị;代表=đại diện;庆祝=chúc mừng, ăn mừng
+g:以……为……|Lấy... làm...|中国菜以米饭为主。=Món ăn Trung Quốc lấy cơm trắng làm chính.|他以老师为榜样。=Anh ấy lấy giáo viên làm tấm gương.
+g:从……来看|Xét từ...|从历史来看，这座建筑很有价值。=Xét từ lịch sử, toà kiến trúc này rất có giá trị.|从结果来看，这个方法很有效。=Xét từ kết quả, phương pháp này rất có hiệu quả.
+d:A 这座古代建筑真有特色。=Toà kiến trúc cổ đại này thật có đặc sắc.
+d:B 它已经保存了六百多年了。=Nó đã được bảo tồn hơn sáu trăm năm rồi.
+d:A 红色在中国文化中代表什么？=Màu đỏ trong văn hoá Trung Quốc đại diện cái gì?
+d:B 红色象征幸福，过年时到处都是红色。=Màu đỏ tượng trưng hạnh phúc, khi ăn tết khắp nơi đều là màu đỏ.
+d:A 现代人还重视传统风俗吗？=Người hiện đại còn coi trọng phong tục truyền thống không?
+d:B 当然，传统文化一直吸引着年轻人。=Đương nhiên, văn hoá truyền thống luôn luôn thu hút người trẻ.
+@商务谈判|Đàm phán thương mại
+w:谈判=đàm phán;合同=hợp đồng;签=ký;合作=hợp tác;双方=hai bên;利润=lợi nhuận;成本=giá thành, chi phí;市场=thị trường;产品=sản phẩm;订单=đơn đặt hàng;交货=giao hàng;优惠=ưu đãi;达成=đạt được;条件=điều kiện
+g:在……方面|Về phương diện...|在价格方面，我们可以优惠。=Về phương diện giá cả, chúng tôi có thể ưu đãi.|他在技术方面很有经验。=Anh ấy về phương diện kỹ thuật rất có kinh nghiệm.
+g:除非……否则……|Trừ phi... nếu không...|除非降低价格，否则我们不签合同。=Trừ phi hạ thấp giá cả, nếu không chúng tôi không ký hợp đồng.|除非你去，否则我不去。=Trừ phi bạn đi, nếu không tôi không đi.
+d:A 我们对贵公司的产品很满意。=Chúng tôi đối với sản phẩm của quý công ty rất hài lòng.
+d:B 谢谢。在价格方面，您有什么要求？=Cảm ơn. Về phương diện giá cả, ngài có yêu cầu gì?
+d:A 如果订单增加，能不能再优惠一些？=Nếu đơn đặt hàng tăng thêm, có thể ưu đãi thêm một ít không?
+d:B 可以优惠百分之五，但是成本已经很高了。=Có thể ưu đãi năm phần trăm, nhưng chi phí đã rất cao rồi.
+d:A 交货时间呢？=Còn thời gian giao hàng?
+d:B 签合同以后三十天交货。=Sau khi ký hợp đồng 30 ngày giao hàng.
+@媒体与舆论|Truyền thông và dư luận
+w:媒体=truyền thông;报道=đưa tin, bài báo;采访=phỏng vấn (báo chí);记者=phóng viên;事实=sự thật;观点=quan điểm;真实=chân thực;谣言=tin đồn;传播=lan truyền;公开=công khai;讨论=thảo luận;分析=phân tích;判断=phán đoán;虚假=giả dối
+g:据……说 / 据了解|Theo như... nói; dẫn nguồn tin.|据报道，明天会有大雨。=Theo đưa tin, ngày mai sẽ có mưa to.|据他说，这是真实的。=Theo anh ấy nói, đây là chân thực.
+g:不是……而是……|Không phải... mà là...|这不是事实，而是谣言。=Đây không phải sự thật, mà là tin đồn.|问题不是钱，而是时间。=Vấn đề không phải tiền, mà là thời gian.
+d:A 你看到网上的报道了吗？=Bạn nhìn thấy bài báo trên mạng chưa?
+d:B 看到了，不过那不是事实，而是谣言。=Nhìn thấy rồi, nhưng đó không phải sự thật, mà là tin đồn.
+d:A 你怎么判断是虚假的？=Bạn sao phán đoán là giả dối?
+d:B 记者采访了本人，他公开说明了情况。=Phóng viên đã phỏng vấn chính người đó, anh ấy đã công khai nói rõ tình hình.
+d:A 谣言传播得真快。=Tin đồn lan truyền thật nhanh.
+d:B 所以看新闻要自己分析。=Cho nên xem tin tức cần tự mình phân tích.
+@心理与情绪|Tâm lý và cảm xúc
+w:心理=tâm lý;情绪=cảm xúc;控制=kiểm soát, khống chế;焦虑=lo âu;孤单=cô đơn;乐观=lạc quan;悲观=bi quan;安慰=an ủi;鼓励=cổ vũ, khích lệ;沟通=giao tiếp, trao đổi;放松=thả lỏng;面对=đối mặt;承受=chịu đựng;调整=điều chỉnh
+g:难免|Khó tránh khỏi.|第一次工作，难免会紧张。=Lần đầu tiên làm việc, khó tránh khỏi sẽ căng thẳng.|人难免犯错。=Con người khó tránh khỏi phạm sai lầm.
+g:一旦……就……|Một khi... thì...|一旦养成习惯，就很难改变。=Một khi hình thành thói quen, thì rất khó thay đổi.|一旦决定，就不要后悔。=Một khi quyết định, thì đừng hối hận.
+d:A 最近我的情绪不太好，总是很焦虑。=Gần đây cảm xúc của tôi không tốt lắm, luôn rất lo âu.
+d:B 工作压力大，难免会焦虑。=Áp lực công việc lớn, khó tránh khỏi sẽ lo âu.
+d:A 我应该怎么调整呢？=Tôi nên điều chỉnh thế nào?
+d:B 多和朋友沟通，周末放松一下。=Giao tiếp nhiều với bạn bè, cuối tuần thả lỏng một chút.
+d:A 谢谢你的安慰和鼓励。=Cảm ơn sự an ủi và khích lệ của bạn.
+d:B 乐观面对，一切都会好起来的。=Lạc quan đối mặt, tất cả đều sẽ tốt lên.
+@经济与消费|Kinh tế và tiêu dùng
+w:经济=kinh tế;消费=tiêu dùng;投资=đầu tư;贷款=vay tiền, khoản vay;利息=tiền lãi;银行=ngân hàng;存款=tiền gửi;风险=rủi ro;股票=cổ phiếu;增长=tăng trưởng;下降=giảm xuống;比例=tỷ lệ;合理=hợp lý;破产=phá sản
+g:占……|Chiếm (tỷ lệ).|房租占收入的三分之一。=Tiền thuê nhà chiếm một phần ba thu nhập.|女生占百分之六十。=Nữ sinh chiếm 60 phần trăm.
+g:增长了 và 增长到|了 + phần tăng thêm; 到 + kết quả cuối.|价格增长了百分之十。=Giá cả đã tăng trưởng 10 phần trăm.|人数增长到一千。=Số người tăng trưởng đến một nghìn.
+d:A 你觉得现在适合投资股票吗？=Bạn cảm thấy bây giờ phù hợp đầu tư cổ phiếu không?
+d:B 股票风险很大，要小心。=Cổ phiếu rủi ro rất lớn, cần cẩn thận.
+d:A 那把钱存在银行呢？=Vậy còn gửi tiền ở ngân hàng?
+d:B 利息下降了，但是比较安全。=Tiền lãi giảm xuống rồi, nhưng tương đối an toàn.
+d:A 我每个月的贷款占收入的一半。=Khoản vay mỗi tháng của tôi chiếm một nửa thu nhập.
+d:B 这个比例不合理，要减少消费。=Tỷ lệ này không hợp lý, cần giảm bớt tiêu dùng.
+@教育的意义|Ý nghĩa của giáo dục
+w:教育=giáo dục;培养=bồi dưỡng;独立=độc lập;思考=suy nghĩ;创造=sáng tạo;启发=gợi mở;强调=nhấn mạnh;忽视=xem nhẹ;平等=bình đẳng;差距=khoảng cách, chênh lệch;资源=tài nguyên;意义=ý nghĩa;促进=thúc đẩy;成长=trưởng thành
+g:之所以……是因为……|Sở dĩ... là bởi vì...|他之所以成功，是因为坚持。=Anh ấy sở dĩ thành công, là bởi vì kiên trì.|我之所以学汉语，是因为工作需要。=Tôi sở dĩ học tiếng Hán, là bởi vì công việc cần.
+g:不得不|Không thể không, buộc phải.|他不得不承认错误。=Anh ấy không thể không thừa nhận sai lầm.|我们不得不改变计划。=Chúng tôi không thể không thay đổi kế hoạch.
+d:A 你认为教育最重要的意义是什么？=Bạn cho rằng ý nghĩa quan trọng nhất của giáo dục là gì?
+d:B 培养学生独立思考的能力。=Bồi dưỡng năng lực suy nghĩ độc lập của học sinh.
+d:A 可是很多学校只强调成绩。=Nhưng mà rất nhiều trường học chỉ nhấn mạnh thành tích.
+d:B 是的，常常忽视了创造能力。=Đúng vậy, thường xuyên xem nhẹ năng lực sáng tạo.
+d:A 城市和农村的差距也很大。=Chênh lệch của thành phố và nông thôn cũng rất lớn.
+d:B 所以教育资源应该更加平等。=Cho nên tài nguyên giáo dục nên càng thêm bình đẳng.
+@职场沟通|Giao tiếp nơi công sở
+w:职场=nơi công sở;上级=cấp trên;下属=cấp dưới;部门=bộ phận, phòng ban;主任=chủ nhiệm;秘书=thư ký;人事=nhân sự;职位=chức vị;升职=thăng chức;辞职=từ chức;退休=nghỉ hưu;录取=trúng tuyển, tuyển chọn;团队=đội nhóm;配合=phối hợp;汇报=báo cáo;方案=phương án;步骤=bước, trình tự;灵活=linh hoạt;委屈=uất ức;体谅=thông cảm
+g:以便|Để tiện cho (mục đích), đầu vế hai.|请留下电话，以便联系。=Xin để lại điện thoại, để tiện liên hệ.|请提前汇报，以便安排。=Xin báo cáo trước, để tiện sắp xếp.
+g:毕竟|Suy cho cùng, dù sao cũng.|他毕竟是新人，难免出错。=Anh ấy dù sao cũng là người mới, khó tránh khỏi sai sót.|毕竟是朋友，别生气了。=Dù sao cũng là bạn bè, đừng tức giận nữa.
+d:A 主任，方案我已经写好了。=Chủ nhiệm, phương án tôi đã viết xong rồi.
+d:B 请尽快发给我，以便下午汇报。=Xin nhanh chóng gửi cho tôi, để tiện buổi chiều báo cáo.
+d:A 人事部门有什么意见吗？=Bộ phận nhân sự có ý kiến gì không?
+d:B 他们希望步骤更灵活一些。=Họ hy vọng các bước linh hoạt hơn một ít.
+d:A 新来的下属还不太会配合。=Cấp dưới mới đến vẫn chưa biết phối hợp lắm.
+d:B 毕竟是新人，多体谅一点儿。=Dù sao cũng là người mới, thông cảm nhiều một chút.
+@工厂生产|Sản xuất ở nhà máy
+w:生产=sản xuất;车间=phân xưởng;机器=máy móc;设备=thiết bị;零件=linh kiện;原料=nguyên liệu;工人=công nhân;操作=thao tác, vận hành;维修=bảo dưỡng sửa chữa;故障=sự cố, hỏng hóc;合格=đạt tiêu chuẩn;检验=kiểm nghiệm;标准=tiêu chuẩn;包装=đóng gói, bao bì;仓库=kho;库存=hàng tồn kho;运输=vận chuyển;安全=an toàn;加急=làm gấp
+g:按 + tiêu chuẩn + động từ|Làm theo tiêu chuẩn, thời hạn.|请按标准检验产品。=Xin theo tiêu chuẩn kiểm nghiệm sản phẩm.|按时交货很重要。=Giao hàng đúng giờ rất quan trọng.
+g:以防|Để phòng (điều xấu).|多准备一些零件，以防万一。=Chuẩn bị nhiều hơn một ít linh kiện, để phòng lỡ như.|定期维修，以防故障。=Bảo dưỡng sửa chữa định kỳ, để phòng sự cố.
+d:A 师傅，这台机器怎么停了？=Sư phụ, máy móc này sao dừng rồi?
+d:B 出故障了，维修的人马上来。=Xảy ra sự cố rồi, người bảo dưỡng sửa chữa lập tức đến.
+d:A 这批订单要加急，明天交货。=Lô đơn đặt hàng này cần làm gấp, ngày mai giao hàng.
+d:B 原料够，但是工人不够。=Nguyên liệu đủ, nhưng công nhân không đủ.
+d:A 产品都检验合格了吗？=Sản phẩm đều kiểm nghiệm đạt tiêu chuẩn chưa?
+d:B 都合格，已经包装好放进仓库了。=Đều đạt tiêu chuẩn, đã đóng gói xong đặt vào kho rồi.
+@饮食文化|Văn hoá ẩm thực
+w:饮食=ăn uống, ẩm thực;烹饪=nấu nướng;炒=xào;煮=luộc, nấu;蒸=hấp;炸=chiên rán;烤=nướng;酱油=xì dầu;醋=giấm;辣椒=ớt;葱=hành;蒜=tỏi;粮食=lương thực;蔬菜=rau củ;海鲜=hải sản;口味=khẩu vị;清淡=thanh đạm;油腻=nhiều dầu mỡ;胃口=khẩu vị, sự thèm ăn;主食=món chính (tinh bột)
+g:Trình tự công thức nấu ăn|先……，接着……，然后……，最后……|先把菜洗干净，接着切好。=Rửa sạch rau trước, tiếp theo cắt xong.|最后放一点儿盐。=Cuối cùng cho một chút muối.
+g:与……相比|So với... (văn viết).|与南方相比，北方的口味更咸。=So với miền nam, khẩu vị miền bắc mặn hơn.|与炸的相比，蒸的更健康。=So với đồ chiên rán, đồ hấp khoẻ mạnh hơn.
+d:A 你会做中国菜吗？=Bạn biết nấu món ăn Trung Quốc không?
+d:B 会一点儿，我常常炒蔬菜。=Biết một chút, tôi thường xuyên xào rau củ.
+d:A 南方和北方的饮食有什么不同？=Ẩm thực miền nam và miền bắc có gì khác nhau?
+d:B 南方主食是米饭，北方爱吃面。=Món chính miền nam là cơm trắng, miền bắc thích ăn mì.
+d:A 我不喜欢油腻的菜。=Tôi không thích món nhiều dầu mỡ.
+d:B 那就吃蒸的海鲜，口味很清淡。=Vậy thì ăn hải sản hấp, khẩu vị rất thanh đạm.
+@交通与城市|Giao thông và thành phố
+w:交通=giao thông;拥挤=chen chúc;高峰=cao điểm;行人=người đi bộ;红绿灯=đèn giao thông;驾驶=lái (xe);驾照=bằng lái xe;罚款=phạt tiền;事故=tai nạn, sự cố;停车场=bãi đỗ xe;桥=cây cầu;隧道=đường hầm;郊区=ngoại ô;市中心=trung tâm thành phố;大厦=toà nhà cao tầng;设施=cơ sở vật chất;公共=công cộng;规划=quy hoạch;绕=đi vòng;导航=dẫn đường
+g:以致|Đến nỗi (kết quả xấu).|他开得太快，以致发生了事故。=Anh ấy lái quá nhanh, đến nỗi đã xảy ra tai nạn.|路上拥挤，以致我迟到了。=Trên đường chen chúc, đến nỗi tôi đến muộn rồi.
+g:趁|Nhân lúc.|趁现在不堵车，快走吧。=Nhân lúc bây giờ không tắc đường, nhanh đi thôi.|趁热吃。=Ăn lúc còn nóng.
+d:A 前面怎么这么拥挤？=Phía trước sao chen chúc như vậy?
+d:B 好像发生了交通事故。=Hình như đã xảy ra tai nạn giao thông.
+d:A 我们从隧道绕过去吧。=Chúng ta đi vòng qua từ đường hầm đi.
+d:B 导航说那边也是高峰。=Dẫn đường nói bên đó cũng là cao điểm.
+d:A 不如把车停在停车场，坐地铁。=Không bằng đỗ xe ở bãi đỗ xe, đi tàu điện ngầm.
+d:B 好主意，公共交通更快。=Ý hay, giao thông công cộng nhanh hơn.
+@运动精神|Tinh thần thể thao
+w:精神=tinh thần;决赛=trận chung kết;对手=đối thủ;胜利=chiến thắng;纪录=kỷ lục;打破=phá vỡ;训练=huấn luyện;体力=thể lực;技巧=kỹ xảo;动作=động tác;裁判=trọng tài;规则=quy tắc;公平=công bằng;荣誉=vinh dự;激烈=kịch liệt;坚强=kiên cường;突出=nổi bật;表现=biểu hiện, thể hiện;奖牌=huy chương
+g:凭|Dựa vào, nhờ vào.|他凭技巧赢了对手。=Anh ấy nhờ vào kỹ xảo thắng đối thủ.|凭票入场。=Vào cửa bằng vé.
+g:何必|Hà tất, cần gì phải.|输了就输了，何必难过？=Thua rồi thì thua rồi, hà tất buồn?|离得这么近，何必坐车？=Gần như vậy, hà tất đi xe?
+d:A 决赛太激烈了！=Trận chung kết quá kịch liệt rồi!
+d:B 对手很强，但是我们的表现更突出。=Đối thủ rất mạnh, nhưng biểu hiện của chúng ta nổi bật hơn.
+d:A 听说有人打破了纪录。=Nghe nói có người đã phá vỡ kỷ lục.
+d:B 对，他凭坚强的精神坚持到最后。=Đúng, anh ấy nhờ vào tinh thần kiên cường kiên trì đến cuối cùng.
+d:A 裁判公平吗？=Trọng tài công bằng không?
+d:B 很公平，大家都遵守规则。=Rất công bằng, mọi người đều tuân thủ quy tắc.
+@自然与气候|Tự nhiên và khí hậu
+w:自然=tự nhiên;沙漠=sa mạc;草原=thảo nguyên;岛屿=hòn đảo;陆地=lục địa;地震=động đất;洪水=lũ lụt;台风=bão;雷=sấm;闪电=tia chớp;雾=sương mù;彩虹=cầu vồng;湿润=ẩm ướt;干燥=khô hạn, khô ráo;预报=dự báo;零下=âm (nhiệt độ);昆虫=côn trùng;植物=thực vật;土壤=thổ nhưỡng, đất
+g:受……影响|Chịu ảnh hưởng của...|受台风影响，飞机不能起飞。=Chịu ảnh hưởng của bão, máy bay không thể cất cánh.|受气候影响，粮食减少了。=Chịu ảnh hưởng của khí hậu, lương thực giảm bớt rồi.
+g:Phân số và phần trăm|Mẫu số + 分之 + tử số.|三分之二=hai phần ba|百分之七十=bảy mươi phần trăm
+d:A 天气预报说台风要来了。=Dự báo thời tiết nói bão sắp đến rồi.
+d:B 受台风影响，学校明天停课。=Chịu ảnh hưởng của bão, trường học ngày mai nghỉ học.
+d:A 会不会有洪水？=Có thể có lũ lụt không?
+d:B 靠近河的地方要特别注意。=Nơi gần sát sông cần đặc biệt chú ý.
+d:A 外面又打雷了。=Bên ngoài lại có sấm rồi.
+d:B 把窗户关好，别出门。=Đóng kỹ cửa sổ, đừng ra khỏi cửa.
+@住房与装修|Nhà ở và trang trí nội thất
+w:装修=trang trí sửa sang nhà;装饰=trang hoàng;布置=bài trí;窗帘=rèm cửa;地毯=thảm;抽屉=ngăn kéo;书架=giá sách;玻璃=thủy tinh, kính;木头=gỗ;油漆=sơn;瓷砖=gạch men;工具=công cụ;锤子=cái búa;钉子=cái đinh;插座=ổ cắm điện;漏水=rò nước;结实=chắc chắn;舒适=dễ chịu, thoải mái;面积=diện tích;平方米=mét vuông
+g:Động từ + 满|Đầy.|书架上摆满了书。=Trên giá sách bày đầy sách rồi.|房间里坐满了人。=Trong phòng ngồi đầy người rồi.
+g:非……不可|Nhất định phải...|漏水了，非修不可。=Rò nước rồi, nhất định phải sửa.|这件事非他不可。=Việc này nhất định phải là anh ấy.
+d:A 你的新家装修好了吗？=Nhà mới của bạn trang trí xong chưa?
+d:B 还没有，厨房漏水，非修不可。=Vẫn chưa, nhà bếp rò nước, nhất định phải sửa.
+d:A 房子面积多大？=Diện tích ngôi nhà bao nhiêu?
+d:B 八十平方米，两个卧室。=80 mét vuông, hai phòng ngủ.
+d:A 窗帘和地毯选好了吗？=Rèm cửa và thảm chọn xong chưa?
+d:B 选好了，我想布置得舒适一点儿。=Chọn xong rồi, tôi muốn bài trí dễ chịu một chút.
+@历史故事|Câu chuyện lịch sử
+w:皇帝=hoàng đế;朝代=triều đại;战争=chiến tranh;和平=hoà bình;英雄=anh hùng;士兵=binh lính;将军=tướng quân;敌人=kẻ địch;统治=thống trị;统一=thống nhất;建立=thành lập, xây dựng;政府=chính phủ;革命=cách mạng;传说=truyền thuyết;神话=thần thoại;博物馆=viện bảo tàng;文物=di vật văn hoá;长城=Vạn Lý Trường Thành;遗产=di sản;悠久=lâu đời
+g:于|Ở, vào (văn viết), đứng sau động từ.|这座桥建于明朝。=Cây cầu này xây vào triều Minh.|他生于一九九零年。=Anh ấy sinh vào năm 1990.
+g:为……所……|Bị, được (văn viết trang trọng của 被).|他的故事为人们所熟悉。=Câu chuyện của anh ấy được mọi người quen thuộc.|长城为世界所知。=Vạn Lý Trường Thành được thế giới biết đến.
+d:A 长城是什么时候建的？=Vạn Lý Trường Thành là xây lúc nào?
+d:B 很多朝代都建过，最早在两千多年前。=Rất nhiều triều đại đều từng xây, sớm nhất vào hơn hai nghìn năm trước.
+d:A 为什么要建长城？=Tại sao phải xây Vạn Lý Trường Thành?
+d:B 为了防止敌人进来，保护和平。=Để ngăn chặn kẻ địch vào, bảo vệ hoà bình.
+d:A 博物馆里有关于它的文物吗？=Trong viện bảo tàng có di vật văn hoá về nó không?
+d:B 有，它是重要的世界文化遗产。=Có, nó là di sản văn hoá thế giới quan trọng.
+@数字时代|Thời đại số
+w:数字=chữ số, kỹ thuật số;程序=chương trình (máy tính), trình tự;系统=hệ thống;文件=tệp, văn kiện;文件夹=thư mục;键盘=bàn phím;鼠标=chuột máy tính;屏幕=màn hình;病毒=vi-rút;安装=cài đặt, lắp đặt;删除=xoá bỏ;复制=sao chép;粘贴=dán (văn bản);搜索=tìm kiếm;浏览=lướt xem;登录=đăng nhập;注册=đăng ký;用户=người dùng;隐私=riêng tư
+g:一旦……就…… và 除非|Dùng để cảnh báo rủi ro.|密码一旦忘了，就很麻烦。=Mật khẩu một khi quên rồi, thì rất phiền phức.|除非你同意，否则不能看你的隐私。=Trừ phi bạn đồng ý, nếu không không thể xem riêng tư của bạn.
+g:Động từ + 掉|Mất đi, hết hẳn.|我把文件删除掉了。=Tôi đã xoá bỏ mất tệp rồi.|把旧密码忘掉吧。=Quên mật khẩu cũ đi.
+d:A 我的电脑好像有病毒。=Máy tính của tôi hình như có vi-rút.
+d:B 你安装了什么程序？=Bạn đã cài đặt chương trình gì?
+d:A 昨天下载了一个免费软件。=Hôm qua đã tải xuống một phần mềm miễn phí.
+d:B 赶快删除掉，再检查一下系统。=Nhanh chóng xoá bỏ đi, rồi kiểm tra một chút hệ thống.
+d:A 重要的文件怎么办？=Tệp quan trọng thì làm sao?
+d:B 先复制一份，然后改密码，保护隐私。=Sao chép một bản trước, sau đó đổi mật khẩu, bảo vệ riêng tư.
+@人际关系|Quan hệ giữa người với người
+w:人际关系=quan hệ giữa người với người;陌生=xa lạ;亲切=thân thiết;真诚=chân thành;虚心=khiêm tốn học hỏi;自私=ích kỷ;小气=keo kiệt;大方=hào phóng;嫉妒=đố kỵ;讽刺=châm biếm;夸=khen;骂=mắng;劝=khuyên;答应=đồng ý, nhận lời;保密=giữ bí mật;秘密=bí mật;打交道=giao thiệp;善良=lương thiện;宝贵=quý báu
+g:跟……打交道|Giao thiệp với ai.|他很会跟客户打交道。=Anh ấy rất biết giao thiệp với khách hàng.|我不喜欢跟自私的人打交道。=Tôi không thích giao thiệp với người ích kỷ.
+g:倒 / 倒是|Lại, thì lại (trái mong đợi, nhượng bộ).|东西倒不贵，就是质量不好。=Đồ thì không đắt, chỉ là chất lượng không tốt.|他没生气，倒笑了。=Anh ấy không tức giận, lại cười.
+d:A 你答应过我保密的！=Bạn đã nhận lời giữ bí mật với tôi mà!
+d:B 对不起，我不是故意说出去的。=Xin lỗi, tôi không phải cố ý nói ra.
+d:A 现在大家都知道我的秘密了。=Bây giờ mọi người đều biết bí mật của tôi rồi.
+d:B 我真诚地向你道歉。=Tôi chân thành xin lỗi bạn.
+d:A 算了，毕竟你是我最亲切的朋友。=Thôi bỏ đi, dù sao bạn là người bạn thân thiết nhất của tôi.
+d:B 你真大方，我们的友谊太宝贵了。=Bạn thật hào phóng, tình bạn của chúng ta quý báu quá.

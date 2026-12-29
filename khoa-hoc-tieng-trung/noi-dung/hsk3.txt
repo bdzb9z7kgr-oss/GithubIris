@@ -1,0 +1,200 @@
+@把门关上|Đóng cửa lại
+w:把=(giới từ đưa tân ngữ lên trước);关=đóng, tắt;灯=đèn;空调=điều hoà;冰箱=tủ lạnh;打扫=quét dọn;干净=sạch sẽ;放=đặt, để;搬=chuyển, dọn;挂=treo;还=trả lại;借=mượn;钥匙=chìa khoá;厨房=nhà bếp;垃圾=rác
+g:Câu chữ 把|Chủ ngữ + 把 + tân ngữ + động từ + thành phần khác. Động từ không đứng một mình.|请把门关上。=Xin đóng cửa lại.|我把书放在桌子上了。=Tôi đã đặt sách ở trên bàn rồi.
+g:Phủ định trước 把|没 / 不 / 别 đứng trước 把.|我没把钥匙带来。=Tôi không mang chìa khoá đến.|别把衣服放在这儿。=Đừng để quần áo ở đây.
+d:A 出门以前，请把灯关上。=Trước khi ra khỏi cửa, xin tắt đèn đi.
+d:B 好的，空调也关了。=Được rồi, điều hoà cũng tắt rồi.
+d:A 你把垃圾放在哪儿了？=Bạn để rác ở đâu rồi?
+d:B 放在厨房门口了。=Để ở cửa nhà bếp rồi.
+d:A 房间打扫干净了吗？=Căn phòng quét dọn sạch sẽ chưa?
+d:B 已经打扫干净了。=Đã quét dọn sạch sẽ rồi.
+@手机被人拿走了|Điện thoại bị người lấy đi rồi
+w:被=bị, được;偷=trộm;丢=mất, vứt;坏=hỏng, xấu;修=sửa;警察=cảnh sát;发现=phát hiện;钱包=ví tiền;护照=hộ chiếu;行李箱=va li;摔=ngã, làm rơi;破=rách, vỡ;生气=tức giận;难过=buồn;终于=cuối cùng
+g:Câu chữ 被|Đối tượng chịu tác động + 被 (+ người làm) + động từ + thành phần khác.|我的手机被偷了。=Điện thoại của tôi bị trộm rồi.|蛋糕被弟弟吃完了。=Bánh ngọt bị em trai ăn hết rồi.
+g:终于……了|Cuối cùng cũng đạt được sau chờ đợi.|我终于找到了。=Tôi cuối cùng tìm thấy rồi.|他终于来了。=Anh ấy cuối cùng đến rồi.
+d:A 你怎么了？看起来很难过。=Bạn sao thế? Trông có vẻ rất buồn.
+d:B 我的钱包被偷了。=Ví tiền của tôi bị trộm rồi.
+d:A 护照也丢了吗？=Hộ chiếu cũng mất rồi à?
+d:B 没有，护照在行李箱里。=Không có, hộ chiếu ở trong va li.
+d:A 快告诉警察吧。=Nhanh nói cho cảnh sát biết đi.
+d:B 警察说会帮我找。=Cảnh sát nói sẽ giúp tôi tìm.
+@越来越习惯|Càng ngày càng quen
+w:越来越=càng ngày càng;习惯=thói quen, quen;环境=môi trường;城市=thành phố;变化=sự thay đổi;发展=phát triển;街道=đường phố;公园=công viên;安静=yên tĩnh;方便=thuận tiện;附近=gần đây, lân cận;邻居=hàng xóm;热情=nhiệt tình;其实=thực ra;刚=vừa mới
+g:越来越 + tính từ|Mức độ tăng theo thời gian. Không thêm 很.|天气越来越热。=Thời tiết càng ngày càng nóng.|汉语越来越有意思。=Tiếng Hán càng ngày càng thú vị.
+g:越 A 越 B|Càng A càng B.|越学越有意思。=Càng học càng thú vị.|雨越下越大。=Mưa càng rơi càng to.
+d:A 你搬到这儿多久了？=Bạn chuyển đến đây bao lâu rồi?
+d:B 刚搬来两个月。=Vừa mới chuyển đến hai tháng.
+d:A 习惯了吗？=Quen chưa?
+d:B 越来越习惯了。=Càng ngày càng quen rồi.
+d:A 附近方便吗？=Lân cận thuận tiện không?
+d:B 很方便，邻居也很热情。=Rất thuận tiện, hàng xóm cũng rất nhiệt tình.
+@除了汉语以外|Ngoài tiếng Hán ra
+w:除了=ngoài... ra;以外=ngoài ra;历史=lịch sử;数学=toán học;体育=thể dục, thể thao;文化=văn hoá;感兴趣=cảm thấy hứng thú;爱好=sở thích;画画儿=vẽ tranh;照相=chụp ảnh;年级=lớp, khối;复习=ôn tập;词典=từ điển;解决=giải quyết;简单=đơn giản
+g:除了……以外，还/都……|Đi với 还/也: ngoài ra còn. Đi với 都: trừ... ra, đều.|除了汉语以外，我还学英语。=Ngoài tiếng Hán ra, tôi còn học tiếng Anh.|除了他以外，我们都去。=Trừ anh ấy ra, chúng tôi đều đi.
+g:对……感兴趣|Hứng thú với...|我对历史感兴趣。=Tôi đối với lịch sử cảm thấy hứng thú.|他对体育不感兴趣。=Anh ấy đối với thể thao không cảm thấy hứng thú.
+d:A 你有什么爱好？=Bạn có sở thích gì?
+d:B 我对中国历史很感兴趣。=Tôi đối với lịch sử Trung Quốc rất cảm thấy hứng thú.
+d:A 除了历史以外呢？=Còn ngoài lịch sử ra?
+d:B 除了历史以外，我还喜欢画画儿。=Ngoài lịch sử ra, tôi còn thích vẽ tranh.
+d:A 数学怎么样？=Toán học thế nào?
+d:B 数学太难，我不感兴趣。=Toán học quá khó, tôi không cảm thấy hứng thú.
+@先吃饭再开会|Ăn cơm trước rồi họp
+w:先=trước tiên;然后=sau đó;最后=cuối cùng;会议=cuộc họp;开会=họp;经理=giám đốc;同事=đồng nghiệp;办公室=văn phòng;电子邮件=thư điện tử;发=gửi, phát;完成=hoàn thành;计划=kế hoạch;要求=yêu cầu;重要=quan trọng;同意=đồng ý
+g:先……再/然后……|Trình tự hành động.|我们先吃饭，然后开会。=Chúng ta ăn cơm trước, sau đó họp.|你先看，再回答。=Bạn xem trước, rồi trả lời.
+g:一……就……|Vừa... liền...|我一到家就睡觉。=Tôi vừa đến nhà liền ngủ.|他一看就懂。=Anh ấy vừa xem liền hiểu.
+d:A 经理，会议几点开始？=Giám đốc, cuộc họp mấy giờ bắt đầu?
+d:B 下午两点。你先把计划发给我。=Buổi chiều 2 giờ. Bạn gửi kế hoạch cho tôi trước.
+d:A 好的，我一写完就发给您。=Được rồi, tôi vừa viết xong liền gửi cho ngài.
+d:B 同事们都知道吗？=Các đồng nghiệp đều biết không?
+d:A 都知道，我已经发了电子邮件。=Đều biết, tôi đã gửi thư điện tử rồi.
+d:B 很好，这个会议很重要。=Rất tốt, cuộc họp này rất quan trọng.
+@你看得见吗？|Bạn nhìn thấy được không?
+w:仔细=tỉ mỉ, kỹ;黑板=bảng đen;眼镜=kính mắt;声音=âm thanh;耳朵=tai;鼻子=mũi;脚=bàn chân;腿=chân, đùi;爬=leo, bò;楼=toà nhà, tầng;层=tầng;电梯=thang máy;重=nặng;轻=nhẹ;动=động, cử động
+g:Bổ ngữ khả năng|Động từ + 得/不 + kết quả: làm được / không làm được.|我看得见。=Tôi nhìn thấy được.|我听不懂。=Tôi nghe không hiểu.
+g:……不动|Không còn sức để làm.|我走不动了。=Tôi đi không nổi nữa rồi.|太重了，我搬不动。=Nặng quá, tôi chuyển không nổi.
+d:A 黑板上的字你看得清楚吗？=Chữ trên bảng đen bạn nhìn rõ ràng được không?
+d:B 看不清楚，我忘了带眼镜。=Nhìn không rõ ràng, tôi quên mang kính mắt rồi.
+d:A 老师的声音听得见吗？=Âm thanh của giáo viên nghe thấy được không?
+d:B 听得见。=Nghe thấy được.
+d:A 教室在八层，你爬得上去吗？=Phòng học ở tầng tám, bạn leo lên được không?
+d:B 爬不动，坐电梯吧！=Leo không nổi, đi thang máy đi!
+@他跑进来了|Anh ấy chạy vào đây rồi
+w:进来=vào đây;出来=ra đây;上去=lên đó;下来=xuống đây;过来=qua đây;过去=qua đó, quá khứ;起来=đứng dậy, lên;教室=phòng học;动物=động vật;狗=chó;猫=mèo;鸟=chim;树=cây;草=cỏ;花=hoa;跑=chạy
+g:Bổ ngữ xu hướng|来: hướng về người nói. 去: rời xa người nói.|他走进来了。=Anh ấy đi vào đây rồi.|狗跑出去了。=Con chó chạy ra ngoài rồi.
+g:Nơi chốn đứng giữa|Động từ + 进/上/回 + nơi chốn + 来/去.|他跑进教室来了。=Anh ấy chạy vào phòng học rồi.|妈妈走上楼去了。=Mẹ đi lên lầu rồi.
+d:A 小猫呢？=Mèo con đâu?
+d:B 它跑出去了。=Nó chạy ra ngoài rồi.
+d:A 你看，它爬到树上去了！=Bạn nhìn, nó leo lên trên cây rồi!
+d:B 快下来！=Nhanh xuống đây!
+d:A 它下来了，跑过来了。=Nó xuống đây rồi, chạy qua đây rồi.
+d:B 太好了，我们把它带回家去吧。=Tốt quá, chúng ta mang nó về nhà đi.
+@只要努力，就能成功|Chỉ cần nỗ lực thì có thể thành công
+w:只要=chỉ cần;只有=chỉ có;相信=tin tưởng;害怕=sợ hãi;担心=lo lắng;放心=yên tâm;水平=trình độ;提高=nâng cao;方法=phương pháp;经验=kinh nghiệm;认真=nghiêm túc, chăm chỉ;满意=hài lòng;留学=du học;语言=ngôn ngữ;信心=lòng tin
+g:只要……就……|Chỉ cần... thì... (điều kiện đủ).|只要努力，就能成功。=Chỉ cần nỗ lực, thì có thể thành công.|只要你来，我就高兴。=Chỉ cần bạn đến, tôi thì vui.
+g:只有……才……|Chỉ có... mới... (điều kiện duy nhất).|只有多练习，才能提高水平。=Chỉ có luyện tập nhiều, mới có thể nâng cao trình độ.|只有他才知道。=Chỉ có anh ấy mới biết.
+d:A 我担心考试考不好。=Tôi lo lắng thi không tốt.
+d:B 别害怕，只要认真复习，就没问题。=Đừng sợ hãi, chỉ cần nghiêm túc ôn tập, thì không vấn đề.
+d:A 你有什么好方法吗？=Bạn có phương pháp gì tốt không?
+d:B 只有每天练习，才能提高水平。=Chỉ có mỗi ngày luyện tập, mới có thể nâng cao trình độ.
+d:A 你说得对，我要有信心。=Bạn nói đúng, tôi phải có lòng tin.
+d:B 相信自己！=Tin tưởng bản thân!
+@一边走一边聊|Vừa đi vừa trò chuyện
+w:一边……一边……=vừa... vừa...;聊天儿=trò chuyện;菜单=thực đơn;点菜=gọi món;筷子=đũa;勺子=thìa;盘子=đĩa;饱=no;饿=đói;渴=khát;甜=ngọt;辣=cay;酸=chua;咸=mặn;苦=đắng;味道=mùi vị;新鲜=tươi
+g:一边……一边……|Hai hành động cùng lúc.|他们一边吃饭一边聊天儿。=Họ vừa ăn cơm vừa trò chuyện.|别一边走路一边看手机。=Đừng vừa đi đường vừa xem điện thoại.
+g:又……又……|Vừa... vừa... (hai tính chất).|这个菜又酸又甜。=Món này vừa chua vừa ngọt.|水果又新鲜又便宜。=Hoa quả vừa tươi vừa rẻ.
+d:A 我饿了，我们点菜吧。=Tôi đói rồi, chúng ta gọi món đi.
+d:B 服务员，请给我们菜单。=Nhân viên phục vụ, xin đưa cho chúng tôi thực đơn.
+d:A 你能吃辣的吗？=Bạn có thể ăn đồ cay không?
+d:B 能吃一点儿，我更喜欢甜的。=Có thể ăn một chút, tôi thích đồ ngọt hơn.
+d:A 这条鱼又酸又甜，味道不错。=Con cá này vừa chua vừa ngọt, mùi vị không tệ.
+d:B 我们一边吃一边聊吧。=Chúng ta vừa ăn vừa trò chuyện nhé.
+@不但会说，而且会写|Không những biết nói mà còn biết viết
+w:不但=không những;而且=mà còn;或者=hoặc là (câu kể);还是=hay là (câu hỏi);选择=lựa chọn;普通话=tiếng phổ thông;节目=chương trình, tiết mục;新闻=tin tức;故事=câu chuyện;了解=tìm hiểu, hiểu rõ;世界=thế giới;国家=quốc gia;关系=quan hệ;影响=ảnh hưởng;奇怪=kỳ lạ
+g:不但……而且……|Không những... mà còn...|他不但会说，而且会写。=Anh ấy không những biết nói, mà còn biết viết.|这儿不但干净，而且安静。=Ở đây không những sạch sẽ, mà còn yên tĩnh.
+g:还是 và 或者|还是 trong câu hỏi lựa chọn, 或者 trong câu kể.|你喝茶还是喝咖啡？=Bạn uống trà hay là uống cà phê?|茶或者咖啡都可以。=Trà hoặc là cà phê đều được.
+d:A 你喜欢看新闻还是看电影？=Bạn thích xem tin tức hay là xem phim?
+d:B 我都喜欢。看新闻能了解世界。=Tôi đều thích. Xem tin tức có thể hiểu rõ thế giới.
+d:A 你普通话说得很好。=Bạn tiếng phổ thông nói rất tốt.
+d:B 谢谢，我每天听中文节目。=Cảm ơn, tôi mỗi ngày nghe chương trình tiếng Trung.
+d:A 听节目不但有意思，而且能提高听力。=Nghe chương trình không những thú vị, mà còn có thể nâng cao khả năng nghe.
+d:B 是啊，你也可以试试。=Đúng vậy, bạn cũng có thể thử xem.
+@我的一天|Một ngày của tôi
+w:刷牙=đánh răng;洗澡=tắm;洗脸=rửa mặt;镜子=gương;头发=tóc;脸=mặt;嘴=miệng;香皂=xà phòng thơm;闹钟=đồng hồ báo thức;醒=tỉnh giấc;困=buồn ngủ;躺=nằm;突然=đột nhiên;马上=lập tức;总是=luôn luôn;一般=thông thường;平时=ngày thường;按时=đúng giờ;毛巾=khăn mặt
+g:总是 / 一般 + động từ|Phó từ tần suất đứng trước động từ.|他总是迟到。=Anh ấy luôn luôn đến muộn.|我一般六点醒。=Tôi thông thường 6 giờ tỉnh giấc.
+g:……的时候|Khi..., lúc...|刷牙的时候别开着水。=Lúc đánh răng đừng mở nước.|我醒的时候，他已经走了。=Lúc tôi tỉnh giấc, anh ấy đã đi rồi.
+d:A 你平时几点起床？=Bạn ngày thường mấy giờ thức dậy?
+d:B 一般六点，闹钟一响我就醒。=Thông thường 6 giờ, đồng hồ báo thức vừa kêu tôi liền tỉnh giấc.
+d:A 起床以后做什么？=Sau khi thức dậy làm gì?
+d:B 马上刷牙、洗脸，然后吃早饭。=Lập tức đánh răng, rửa mặt, sau đó ăn bữa sáng.
+d:A 晚上几点洗澡？=Buổi tối mấy giờ tắm?
+d:B 九点洗澡，十点按时睡觉。=9 giờ tắm, 10 giờ đúng giờ ngủ.
+@租房子|Thuê nhà
+w:租=thuê;房子=ngôi nhà;房东=chủ nhà;客厅=phòng khách;卧室=phòng ngủ;洗手间=nhà vệ sinh;阳台=ban công;窗户=cửa sổ;家具=đồ nội thất;沙发=ghế sô pha;床=giường;洗衣机=máy giặt;墙=bức tường;空=trống;押金=tiền đặt cọc;水电费=tiền điện nước;合适=thích hợp;交=nộp, giao;靠近=gần sát
+g:Động từ + 着 trong câu tồn tại|Nơi chốn + động từ + 着 + vật.|墙上挂着一张画。=Trên tường treo một bức tranh.|客厅里放着沙发。=Trong phòng khách đặt ghế sô pha.
+g:离……近 và 靠近|离 là giới từ đi với tính từ, 靠近 là động từ có tân ngữ.|房子离地铁站很近。=Ngôi nhà cách trạm tàu điện ngầm rất gần.|房子靠近公园。=Ngôi nhà gần sát công viên.
+d:A 您好，我想租房子。=Xin chào, tôi muốn thuê nhà.
+d:B 这套有两个卧室，一个客厅。=Căn này có hai phòng ngủ, một phòng khách.
+d:A 有洗衣机和空调吗？=Có máy giặt và điều hoà không?
+d:B 都有，家具也是新的。=Đều có, đồ nội thất cũng là mới.
+d:A 要交多少押金？=Cần nộp bao nhiêu tiền đặt cọc?
+d:B 一个月的房租，水电费自己交。=Một tháng tiền thuê nhà, tiền điện nước tự mình nộp.
+@我的家乡|Quê hương của tôi
+w:家乡=quê hương;农村=nông thôn;村子=thôn làng;河=sông;湖=hồ;山=núi;海=biển;海边=bờ biển;南方=miền nam;北方=miền bắc;中间=ở giữa;季节=mùa;天空=bầu trời;人们=mọi người;种地=làm ruộng;养=nuôi;牛=bò, trâu;马=ngựa;羊=dê, cừu;想念=nhớ nhung
+g:Địa điểm + 是 + vật|是 cho biết nơi đó chính là gì.|村子前面是一条河。=Phía trước thôn làng là một con sông.|学校后面是山。=Phía sau trường học là núi.
+g:Lặp lại tính từ|AA的 hoặc AABB的, tăng sự sinh động.|高高的山=ngọn núi cao cao|干干净净的房间=căn phòng sạch sạch sẽ sẽ
+d:A 你的家乡在哪儿？=Quê hương của bạn ở đâu?
+d:B 在南方的一个小村子。=Ở một thôn làng nhỏ của miền nam.
+d:A 那儿的风景怎么样？=Phong cảnh ở đó thế nào?
+d:B 前面是河，后面是山，空气很好。=Phía trước là sông, phía sau là núi, không khí rất tốt.
+d:A 你家养牛吗？=Nhà bạn nuôi bò không?
+d:B 以前养，现在不养了。我常常想念家乡。=Trước đây nuôi, bây giờ không nuôi nữa. Tôi thường xuyên nhớ nhung quê hương.
+@打电话请假|Gọi điện thoại xin nghỉ
+w:请假=xin nghỉ;舒服=thoải mái, dễ chịu;检查=kiểm tra;护士=y tá;痛=đau;嗓子=cổ họng;牙=răng;肚子=bụng;多久=bao lâu;出院=ra viện;住院=nằm viện;照顾=chăm sóc;关心=quan tâm;感谢=cảm tạ;消息=tin tức;接=đón, nhận (điện thoại);回复=trả lời lại;留言=để lại lời nhắn;麻烦=phiền phức, làm phiền
+g:向 / 跟 + người + động từ|Chỉ đối tượng của hành động.|我向经理请假。=Tôi xin nghỉ với giám đốc.|他跟我说了这件事。=Anh ấy nói với tôi việc này rồi.
+g:多 / 少 + động từ|Khuyên làm nhiều hơn hoặc ít đi.|你要多喝水。=Bạn cần uống nhiều nước.|晚上少吃一点儿。=Buổi tối ăn ít một chút.
+d:A 喂，经理，我想请假。=A lô, giám đốc, tôi muốn xin nghỉ.
+d:B 怎么了？哪儿不舒服？=Sao thế? Chỗ nào không thoải mái?
+d:A 我肚子疼，要去医院检查。=Tôi đau bụng, cần đi bệnh viện kiểm tra.
+d:B 很疼吗？要不要人照顾？=Rất đau à? Có cần người chăm sóc không?
+d:A 不太疼，谢谢您的关心。=Không đau lắm, cảm ơn sự quan tâm của ngài.
+d:B 好好休息，有消息给我留言。=Nghỉ ngơi cho tốt, có tin tức để lại lời nhắn cho tôi.
+@在银行|Ở ngân hàng
+w:银行卡=thẻ ngân hàng;取钱=rút tiền;存钱=gửi tiền;换钱=đổi tiền;人民币=nhân dân tệ;越南盾=đồng Việt Nam;元=đồng, nhân dân tệ;角=hào;填=điền (đơn);表=bảng, mẫu đơn;签字=ký tên;排队=xếp hàng;窗口=ô cửa giao dịch;号码=số (điện thoại, thứ tự);身份证=chứng minh thư;复印=phô tô;张=tờ, tấm;办=làm, giải quyết;办理=làm thủ tục;营业=kinh doanh, mở cửa
+g:Số thập phân của tiền|块 (元) → 毛 (角) → 分.|三块五毛=ba tệ rưỡi|十二元八角=mười hai tệ tám hào
+g:Động từ hai âm tiết + 一下|Làm nhanh, nói lịch sự.|请您填一下表。=Xin ngài điền một chút vào mẫu đơn.|麻烦您签一下字。=Làm phiền ngài ký tên một chút.
+d:A 您好，我想办一张银行卡。=Xin chào, tôi muốn làm một tấm thẻ ngân hàng.
+d:B 请先填一下这张表。=Xin điền một chút tờ mẫu đơn này trước.
+d:A 填好了，在哪儿签字？=Điền xong rồi, ký tên ở đâu?
+d:B 在这儿。请给我您的护照。=Ở đây. Xin đưa cho tôi hộ chiếu của ngài.
+d:A 可以在这儿换人民币吗？=Có thể đổi nhân dân tệ ở đây không?
+d:B 可以，请去三号窗口排队。=Có thể, xin đi ô cửa số ba xếp hàng.
+@比赛|Thi đấu
+w:比赛=thi đấu, trận đấu;队=đội;队员=thành viên đội;赢=thắng;输=thua;加油=cố lên;球=quả bóng;乒乓球=bóng bàn;羽毛球=cầu lông;网球=quần vợt;场=trận, sân;教练=huấn luyện viên;观众=khán giả;紧张=căng thẳng;精彩=đặc sắc;激动=xúc động;冠军=quán quân;受伤=bị thương;结束=kết thúc
+g:A 跟 B 一样 + tính từ|So sánh ngang bằng.|他跑得跟我一样快。=Anh ấy chạy nhanh giống như tôi.|这场比赛跟上次一样精彩。=Trận đấu này đặc sắc giống như lần trước.
+g:Tỷ số và 比|Số + 比 + số.|三比二=ba hai (tỷ số)|我们以二比一赢了。=Chúng tôi thắng với hai một.
+d:A 昨天的比赛你看了吗？=Trận đấu hôm qua bạn xem chưa?
+d:B 看了，非常精彩！=Xem rồi, vô cùng đặc sắc!
+d:A 哪个队赢了？=Đội nào thắng rồi?
+d:B 我们学校的队赢了，三比二。=Đội của trường chúng tôi thắng rồi, ba hai.
+d:A 听说有一个队员受伤了。=Nghe nói có một thành viên đội bị thương rồi.
+d:B 是，教练很紧张，观众一直喊“加油”。=Phải, huấn luyện viên rất căng thẳng, khán giả luôn hô "cố lên".
+@过春节|Đón Tết Nguyên đán
+w:春节=Tết Nguyên đán;节日=ngày lễ;中秋节=Tết Trung thu;月饼=bánh trung thu;月亮=mặt trăng;饺子=sủi cảo;包=gói, túi;团圆=đoàn viên;亲戚=họ hàng;拜年=chúc tết;放假=nghỉ lễ;假期=kỳ nghỉ;鞭炮=pháo;除夕=đêm giao thừa;灯笼=đèn lồng;贴=dán;春联=câu đối tết;热闹=náo nhiệt;叔叔=chú;阿姨=cô, dì;聚=tụ họp
+g:每……都……|Mỗi... đều...|每个人都很高兴。=Mỗi người đều rất vui.|每年春节我都回家。=Mỗi năm Tết Nguyên đán tôi đều về nhà.
+g:Động từ + 起来|Bắt đầu và tiếp tục.|大家笑起来了。=Mọi người cười lên rồi.|天气热起来了。=Thời tiết nóng lên rồi.
+d:A 春节你们放几天假？=Tết Nguyên đán các bạn nghỉ lễ mấy ngày?
+d:B 放八天。我每年都回家团圆。=Nghỉ tám ngày. Tôi mỗi năm đều về nhà đoàn viên.
+d:A 除夕晚上做什么？=Buổi tối đêm giao thừa làm gì?
+d:B 一家人一起包饺子、聊天儿。=Người một nhà cùng nhau gói sủi cảo, trò chuyện.
+d:A 听起来很热闹！=Nghe có vẻ rất náo nhiệt!
+d:B 是啊，第二天去亲戚家拜年。=Đúng vậy, ngày thứ hai đi nhà họ hàng chúc tết.
+@网上生活|Cuộc sống trên mạng
+w:上网=lên mạng;网站=trang web;下载=tải xuống;软件=phần mềm;照片=ảnh;视频=video;拍=chụp, quay;发送=gửi đi;短信=tin nhắn;微信=WeChat;联系=liên hệ;地址=địa chỉ;快递=chuyển phát nhanh;充电=sạc điện;没电=hết pin;打开=mở ra;关闭=đóng lại;游戏=trò chơi;平板电脑=máy tính bảng
+g:用 + công cụ + động từ|Dùng cái gì để làm gì.|我用手机上网。=Tôi dùng điện thoại di động lên mạng.|他用中文写短信。=Anh ấy dùng tiếng Trung viết tin nhắn.
+g:Động từ + 给 + người|Trao gửi tới ai.|请把照片发给我。=Xin gửi ảnh cho tôi.|书已经还给他了。=Sách đã trả lại cho anh ấy rồi.
+d:A 你有微信吗？=Bạn có WeChat không?
+d:B 有，我们用微信联系吧。=Có, chúng ta dùng WeChat liên hệ nhé.
+d:A 请把昨天的照片发给我。=Xin gửi ảnh hôm qua cho tôi.
+d:B 等一下，我的手机没电了。=Đợi một chút, điện thoại di động của tôi hết pin rồi.
+d:A 你先充电，不着急。=Bạn sạc điện trước, không vội.
+d:B 好的，充好电马上发给你。=Được rồi, sạc xong điện lập tức gửi cho bạn.
+@去理发和买衣服|Đi cắt tóc và mua quần áo
+w:理发=cắt tóc;剪=cắt;裙子=váy;衬衫=áo sơ mi;外套=áo khoác;毛衣=áo len;袜子=tất;试=thử;大小=kích cỡ;黄=vàng;绿=xanh lá;灰=xám;样子=dáng vẻ, kiểu dáng;年轻人=người trẻ;好看=đẹp;合身=vừa người;普通=bình thường, phổ thông;换=đổi, thay
+g:有点儿 và 一点儿|有点儿 + tính từ (không hài lòng); tính từ + 一点儿 (so sánh).|这件有点儿大。=Chiếc này hơi to.|有小一点儿的吗？=Có cái nhỏ hơn một chút không?
+g:Lặp lại động từ|Làm thử, làm nhẹ nhàng: AA, A一A, ABAB.|你试试这件。=Bạn thử chiếc này xem.|我想一想。=Tôi nghĩ một chút.
+d:A 您好，我可以试试这件衬衫吗？=Xin chào, tôi có thể thử chiếc áo sơ mi này không?
+d:B 可以，您穿多大号的？=Có thể, ngài mặc cỡ bao nhiêu?
+d:A 中号。这件有点儿大。=Cỡ vừa. Chiếc này hơi to.
+d:B 我给您换一件小一点儿的。=Tôi đổi cho ngài một chiếc nhỏ hơn một chút.
+d:A 这件很合身，有绿的吗？=Chiếc này rất vừa người, có màu xanh lá không?
+d:B 没有绿的，有黄的和灰的。=Không có màu xanh lá, có màu vàng và màu xám.
+@我的梦想|Ước mơ của tôi
+w:将来=tương lai;愿意=bằng lòng;梦=giấc mơ;成为=trở thành;校长=hiệu trưởng;司机=tài xế;演员=diễn viên;警官=sĩ quan cảnh sát;科学家=nhà khoa học;大学=đại học;毕业=tốt nghiệp;中学=trường trung học;小学=trường tiểu học;教师=giáo viên;特别=đặc biệt;自己=bản thân, tự mình;必须=bắt buộc, phải;为了=để, vì
+g:为了……|Để... (mục đích), đặt đầu câu.|为了考上大学，他每天学习。=Để thi đỗ đại học, anh ấy mỗi ngày học tập.|为了健康，我不抽烟。=Vì sức khoẻ, tôi không hút thuốc.
+g:Động từ + 成|Biến thành, trở thành.|他把故事写成了书。=Anh ấy đã viết câu chuyện thành sách.|请翻译成中文。=Xin dịch thành tiếng Trung.
+d:A 你将来想做什么？=Bạn tương lai muốn làm gì?
+d:B 我想成为一名教师。=Tôi muốn trở thành một giáo viên.
+d:A 为什么？=Tại sao?
+d:B 我特别喜欢和孩子在一起。=Tôi đặc biệt thích ở cùng với trẻ con.
+d:A 那你必须先上大学。=Vậy bạn phải học đại học trước.
+d:B 对，为了梦想，我愿意努力。=Đúng, vì ước mơ, tôi bằng lòng nỗ lực.

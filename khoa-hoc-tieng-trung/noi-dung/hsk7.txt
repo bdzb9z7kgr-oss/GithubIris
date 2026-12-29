@@ -1,0 +1,140 @@
+@学术写作|Viết học thuật
+w:论文=luận văn;论点=luận điểm;论证=luận chứng;文献=văn hiến, tài liệu tham khảo;引用=trích dẫn;摘要=tóm tắt;假设=giả thiết;数据=dữ liệu, số liệu;严谨=chặt chẽ, nghiêm cẩn;客观=khách quan;综上所述=tóm lại những điều trên;阐述=trình bày;局限=hạn chế;探讨=nghiên cứu thảo luận
+g:Khung bài luận|提出问题 (nêu vấn đề) → 分析问题 (phân tích) → 解决问题 (giải quyết). Kết bài bằng 综上所述.|本文旨在探讨语言与文化的关系。=Bài này nhằm nghiên cứu thảo luận quan hệ của ngôn ngữ và văn hoá.|综上所述，该假设成立。=Tóm lại những điều trên, giả thiết này thành lập.
+g:Từ văn viết|该 = 这个, 其 = 他/它的, 之 = 的, 均 = 都, 则 = 就.|该方法及其效果=phương pháp này và hiệu quả của nó|结果均符合要求。=Kết quả đều phù hợp yêu cầu.
+d:A 教授，我的论文还有哪些问题？=Giáo sư, luận văn của tôi còn những vấn đề nào?
+d:B 论点明确，但是论证不够严谨。=Luận điểm rõ ràng, nhưng luận chứng không đủ chặt chẽ.
+d:A 是数据不够吗？=Là dữ liệu không đủ à?
+d:B 数据够了，但要说明研究的局限。=Dữ liệu đủ rồi, nhưng phải nói rõ hạn chế của nghiên cứu.
+d:A 引用的文献需要补充吗？=Tài liệu tham khảo trích dẫn cần bổ sung không?
+d:B 需要，最好引用近五年的文献。=Cần, tốt nhất trích dẫn tài liệu năm năm gần đây.
+@翻译的艺术|Nghệ thuật dịch
+w:口译=phiên dịch nói;笔译=biên dịch;原文=nguyên văn;译文=bản dịch;忠实=trung thực, trung thành;通顺=trôi chảy;直译=dịch thẳng, dịch sát chữ;意译=dịch thoát ý;语境=ngữ cảnh;歧义=nghĩa mơ hồ, đa nghĩa;术语=thuật ngữ;斟酌=cân nhắc;对应=đối ứng, tương ứng;同声传译=phiên dịch song song
+g:Trật tự định ngữ Trung – Việt|Định ngữ tiếng Trung đứng trước danh từ, tiếng Việt đứng sau.|昨天买的红色衣服=quần áo màu đỏ mua hôm qua|公司新来的翻译=phiên dịch mới đến của công ty
+g:Dịch câu 把 và 被|把 → động từ + tân ngữ hoặc "đem". 被 → "bị" (xấu) hoặc "được" (tốt).|他被公司表扬了。=Anh ấy được công ty khen ngợi rồi.|他被老板批评了。=Anh ấy bị ông chủ phê bình rồi.
+d:A 翻译最难的是什么？=Phiên dịch khó nhất là gì?
+d:B 既要忠实原文，又要译文通顺。=Vừa phải trung thành nguyên văn, vừa phải bản dịch trôi chảy.
+d:A 遇到有歧义的句子怎么办？=Gặp phải câu có nghĩa mơ hồ thì làm sao?
+d:B 要看语境，仔细斟酌每个词。=Phải xem ngữ cảnh, tỉ mỉ cân nhắc mỗi từ.
+d:A 口译和笔译，你更喜欢哪个？=Phiên dịch nói và biên dịch, bạn thích cái nào hơn?
+d:B 笔译，因为有时间查术语。=Biên dịch, bởi vì có thời gian tra thuật ngữ.
+@社会变迁|Sự biến đổi của xã hội
+w:变迁=biến đổi;人口=dân số;老龄化=già hoá;城镇化=đô thị hoá;就业=việc làm;贫富=giàu nghèo;保障=bảo đảm;福利=phúc lợi;阶层=tầng lớp;流动=lưu động;缓解=làm dịu, giảm bớt;面临=đứng trước;改革=cải cách;弱势群体=nhóm yếu thế
+g:鉴于……|Xét thấy...|鉴于人口老龄化，必须改革制度。=Xét thấy dân số già hoá, phải cải cách chế độ.|鉴于情况特殊，我们推迟会议。=Xét thấy tình hình đặc biệt, chúng tôi hoãn lại cuộc họp.
+g:不容 + động từ|Không cho phép (trang trọng).|这个问题不容忽视。=Vấn đề này không cho phép xem nhẹ.|情况紧急，不容犹豫。=Tình hình khẩn cấp, không cho phép do dự.
+d:A 很多国家都面临人口老龄化的问题。=Rất nhiều quốc gia đều đứng trước vấn đề dân số già hoá.
+d:B 这会影响就业和社会保障。=Điều này sẽ ảnh hưởng việc làm và bảo đảm xã hội.
+d:A 有什么办法缓解吗？=Có cách gì làm dịu không?
+d:B 改革制度，提高老年人的福利。=Cải cách chế độ, nâng cao phúc lợi của người cao tuổi.
+d:A 弱势群体的问题也不容忽视。=Vấn đề của nhóm yếu thế cũng không cho phép xem nhẹ.
+d:B 没错，这需要全社会共同努力。=Không sai, điều này cần toàn xã hội cùng nhau nỗ lực.
+@哲学思考|Suy ngẫm triết học
+w:哲学=triết học;儒家=Nho gia;道家=Đạo gia;道德=đạo đức;仁爱=nhân ái;和谐=hài hoà;境界=cảnh giới;本质=bản chất;辩证=biện chứng;矛盾=mâu thuẫn;顺其自然=thuận theo tự nhiên;修养=tu dưỡng;真理=chân lý;领悟=lĩnh ngộ
+g:Cổ văn thường gặp|之 = 的 / đại từ; 乎 = 吗; 者 = người, kẻ; 而 = và, mà; 己 = bản thân.|己所不欲，勿施于人。=Điều mình không muốn, đừng làm cho người khác.|学而时习之，不亦说乎？=Học mà thường xuyên luyện tập điều đó, chẳng phải cũng vui sao?
+g:未必 / 未尝不……|未必: chưa chắc. 未尝不: chưa hẳn là không.|贵的未必好。=Đắt chưa chắc tốt.|这未尝不是好事。=Đây chưa hẳn không phải việc tốt.
+d:A 儒家思想的本质是什么？=Bản chất của tư tưởng Nho gia là gì?
+d:B 可以说是“仁爱”，强调人的道德修养。=Có thể nói là "nhân ái", nhấn mạnh tu dưỡng đạo đức của con người.
+d:A 道家呢？=Còn Đạo gia?
+d:B 道家主张顺其自然。=Đạo gia chủ trương thuận theo tự nhiên.
+d:A 这两种思想矛盾吗？=Hai loại tư tưởng này mâu thuẫn không?
+d:B 未必，很多人同时受到两种思想的影响。=Chưa chắc, rất nhiều người đồng thời chịu ảnh hưởng của hai loại tư tưởng.
+@演讲与辩论|Diễn thuyết và tranh biện
+w:演讲=diễn thuyết;辩论=tranh biện;说服=thuyết phục;反驳=phản bác;立场=lập trường;逻辑=logic;口才=tài ăn nói;即兴=ngẫu hứng, ứng khẩu;语气=ngữ khí, giọng điệu;打动=làm cảm động;共鸣=đồng cảm, cộng hưởng;言之有理=nói có lý;滔滔不绝=thao thao bất tuyệt;一针见血=nói trúng tim đen
+g:诚然……然而……|Đúng là... tuy nhiên... (nhượng bộ rồi phản bác).|诚然，钱很重要，然而健康更重要。=Đúng là tiền rất quan trọng, tuy nhiên sức khoẻ càng quan trọng.|诚然，他有错，然而责任不全在他。=Đúng là anh ấy có lỗi, tuy nhiên trách nhiệm không hoàn toàn ở anh ấy.
+g:何尝不……|Hỏi tu từ: nào đâu phải không...|我何尝不想回家？=Tôi nào đâu phải không muốn về nhà?|这何尝不是一种幸福？=Đây nào đâu phải không là một loại hạnh phúc?
+d:A 你的演讲真打动人！=Bài diễn thuyết của bạn thật làm cảm động người!
+d:B 谢谢，我准备了很久。=Cảm ơn, tôi đã chuẩn bị rất lâu.
+d:A 辩论的时候，怎么反驳对方？=Lúc tranh biện, phản bác đối phương thế nào?
+d:B 先听清对方的逻辑，再一针见血地指出问题。=Nghe rõ logic của đối phương trước, rồi nói trúng tim đen chỉ ra vấn đề.
+d:A 我口才不好，一紧张就忘词。=Tài ăn nói của tôi không tốt, vừa căng thẳng liền quên lời.
+d:B 滔滔不绝不等于有说服力，言之有理才重要。=Thao thao bất tuyệt không đồng nghĩa với có sức thuyết phục, nói có lý mới quan trọng.
+@学无止境|Học không có điểm dừng
+w:学无止境=học không có điểm dừng;循序渐进=tuần tự tiến dần;持之以恒=kiên trì bền bỉ;温故知新=ôn cũ biết mới;博大精深=rộng lớn tinh thâm;融会贯通=hiểu thấu thông suốt;潜移默化=thay đổi một cách vô tri vô giác;日积月累=tích tiểu thành đại (ngày tháng tích luỹ);母语=tiếng mẹ đẻ;思维=tư duy;地道=chuẩn bản ngữ;谦虚=khiêm tốn;自律=tự giác kỷ luật;造诣=trình độ, thành tựu
+g:Phân biệt từ gần nghĩa|So sánh ba điểm: phạm vi nghĩa, từ đi kèm, sắc thái trang trọng.|改善生活=cải thiện cuộc sống|改正错误=sửa chữa sai lầm|改进技术=cải tiến kỹ thuật
+g:唯有……方能……|Chỉ có... mới có thể... (= 只有……才能……, văn viết).|唯有持之以恒，方能成功。=Chỉ có kiên trì bền bỉ, mới có thể thành công.|唯有谦虚，方能进步。=Chỉ có khiêm tốn, mới có thể tiến bộ.
+d:A 学了这么多年，你觉得最重要的是什么？=Học nhiều năm như vậy, bạn cảm thấy quan trọng nhất là gì?
+d:B 循序渐进，持之以恒。=Tuần tự tiến dần, kiên trì bền bỉ.
+d:A 怎样才能说得更地道？=Làm sao mới có thể nói chuẩn bản ngữ hơn?
+d:B 多听多读，潜移默化地培养中文思维。=Nghe nhiều đọc nhiều, vô tri vô giác bồi dưỡng tư duy tiếng Trung.
+d:A 你已经达到很高的水平了！=Bạn đã đạt đến trình độ rất cao rồi!
+d:B 哪里，汉语博大精深，学无止境。=Đâu có, tiếng Hán rộng lớn tinh thâm, học không có điểm dừng.
+@公文与书信|Công văn và thư tín
+w:公文=công văn;书信=thư từ;敬启=kính thư;兹=nay (văn viết);特此=nhân đây;函=thư công vụ;贵方=quý phương, bên quý vị;我方=phía chúng tôi;谨=trân trọng, kính cẩn;恳请=khẩn thiết mời, kính xin;鉴谅=mong thông cảm;承蒙=được sự (quan tâm) của;致函=gửi thư đến;附件=tệp đính kèm;盖章=đóng dấu;落款=đề tên ở cuối thư;惠顾=chiếu cố, ủng hộ;即日起=kể từ hôm nay;逾期=quá thời hạn;有效期=thời hạn hiệu lực
+g:Mở và kết thư trang trọng|Mở: 尊敬的……. Kết: 此致敬礼, 特此通知.|尊敬的王先生：=Kính gửi ông Vương:|特此通知。=Nhân đây thông báo.
+g:兹 + động từ|Nay (mở đầu công văn).|兹证明阮明为我公司员工。=Nay chứng minh Nguyễn Minh là nhân viên công ty chúng tôi.|兹定于五月一日开会。=Nay định vào ngày 1 tháng 5 họp.
+d:A 这封函怎么开头比较正式？=Bức thư công vụ này mở đầu thế nào tương đối chính thức?
+d:B 先写“尊敬的”，再说明致函的原因。=Viết "Kính gửi" trước, rồi nói rõ nguyên nhân gửi thư đến.
+d:A 请对方回复用什么词？=Xin đối phương trả lời dùng từ gì?
+d:B 可以写“恳请贵方尽快回复”。=Có thể viết "kính xin quý phương nhanh chóng trả lời".
+d:A 附件也要盖章吗？=Tệp đính kèm cũng phải đóng dấu không?
+d:B 要，落款和有效期也不能漏。=Phải, đề tên ở cuối thư và thời hạn hiệu lực cũng không thể sót.
+@商务高级汉语|Tiếng Trung thương mại cao cấp
+w:招标=mời thầu;投标=đấu thầu;中标=trúng thầu;报价=báo giá;协商=hiệp thương, thương lượng;让步=nhượng bộ;违约=vi phạm hợp đồng;索赔=đòi bồi thường;垄断=độc quyền;融资=huy động vốn;上市=lên sàn, ra mắt thị trường;股东=cổ đông;董事会=hội đồng quản trị;并购=sáp nhập mua lại;资产=tài sản;负债=nợ phải trả;审计=kiểm toán;通货膨胀=lạm phát;汇率=tỷ giá hối đoái;代理商=đại lý
+g:在……的前提下|Trên tiền đề, với điều kiện.|在保证质量的前提下，可以降低报价。=Trên tiền đề bảo đảm chất lượng, có thể hạ thấp báo giá.|在双方同意的前提下修改合同。=Trên tiền đề hai bên đồng ý sửa đổi hợp đồng.
+g:以……的名义|Nhân danh...|他以公司的名义投标。=Anh ấy nhân danh công ty đấu thầu.|我以个人名义参加。=Tôi tham gia với danh nghĩa cá nhân.
+d:A 贵公司的报价能否再低一些？=Báo giá của quý công ty có thể thấp hơn một ít không?
+d:B 在保证质量的前提下，我们可以让步百分之三。=Trên tiền đề bảo đảm chất lượng, chúng tôi có thể nhượng bộ ba phần trăm.
+d:A 如果贵方违约怎么办？=Nếu quý phương vi phạm hợp đồng thì làm sao?
+d:B 按照合同，您有权索赔。=Theo hợp đồng, ngài có quyền đòi bồi thường.
+d:A 汇率变化的风险由谁承担？=Rủi ro tỷ giá hối đoái thay đổi do ai gánh chịu?
+d:B 这一点可以进一步协商。=Điểm này có thể tiến một bước thương lượng.
+@古典诗词|Thơ từ cổ điển
+w:古典=cổ điển;诗词=thơ từ;唐诗=thơ Đường;宋词=từ thời Tống;诗人=nhà thơ;韵律=vần luật;押韵=gieo vần;对仗=đối ngẫu;意境=ý cảnh;抒情=trữ tình;寄托=gửi gắm;思乡=nhớ quê;离别=ly biệt;豪放=hào phóng (phong cách thơ);婉约=uyển chuyển, hàm súc;凝练=cô đọng;朗诵=ngâm đọc;流传=lưu truyền;千古=nghìn xưa;绝句=thơ tuyệt cú
+g:Thơ "Tĩnh dạ tứ" của Lý Bạch|Thơ ngũ ngôn, mỗi câu ngắt 2/3.|床前明月光，疑是地上霜。=Đầu giường ánh trăng sáng, ngỡ là sương trên mặt đất.|举头望明月，低头思故乡。=Ngẩng đầu nhìn trăng sáng, cúi đầu nhớ quê hương.
+g:借景抒情|Mượn cảnh tả tình: miêu tả cảnh để biểu đạt tình cảm.|诗人用月亮寄托思乡之情。=Nhà thơ dùng mặt trăng gửi gắm tình nhớ quê.|用雨水表达离别的忧愁。=Dùng nước mưa biểu đạt ưu sầu của ly biệt.
+d:A 你会背唐诗吗？=Bạn biết đọc thuộc thơ Đường không?
+d:B 会，我最喜欢李白的《静夜思》。=Biết, tôi thích nhất "Tĩnh dạ tứ" của Lý Bạch.
+d:A 这首诗表达了什么？=Bài thơ này biểu đạt cái gì?
+d:B 诗人看到月亮，寄托思乡的感情。=Nhà thơ nhìn thấy mặt trăng, gửi gắm tình cảm nhớ quê.
+d:A 为什么能流传千古？=Tại sao có thể lưu truyền nghìn xưa?
+d:B 因为语言凝练，意境很深。=Bởi vì ngôn ngữ cô đọng, ý cảnh rất sâu.
+@科学前沿|Tuyến đầu khoa học
+w:前沿=tuyến đầu;量子=lượng tử;纳米=nano;芯片=con chip;算法=thuật toán;大数据=dữ liệu lớn;云计算=điện toán đám mây;机器人=người máy;自动化=tự động hoá;半导体=chất bán dẫn;专利=bằng sáng chế;实验室=phòng thí nghiệm;变量=biến số;误差=sai số;推论=suy luận;验证=kiểm chứng;颠覆=lật đổ, đảo lộn;伦理=luân lý;监管=giám sát quản lý;里程碑=cột mốc
+g:鉴于 và 基于|鉴于: xét thấy (lý do). 基于: dựa trên (cơ sở).|基于大数据，我们建立了模型。=Dựa trên dữ liệu lớn, chúng tôi đã xây dựng mô hình.|基于实验结果，该推论成立。=Dựa trên kết quả thực nghiệm, suy luận này thành lập.
+g:一般而言 / 相对而言|Nói chung / nói một cách tương đối.|相对而言，这种算法更快。=Nói một cách tương đối, loại thuật toán này nhanh hơn.|一般而言，误差很小。=Nói chung, sai số rất nhỏ.
+d:A 你们实验室研究什么？=Phòng thí nghiệm của các bạn nghiên cứu gì?
+d:B 研究新一代芯片和算法。=Nghiên cứu con chip và thuật toán thế hệ mới.
+d:A 结果验证了吗？=Kết quả kiểm chứng chưa?
+d:B 验证了，误差比以前小得多。=Kiểm chứng rồi, sai số nhỏ hơn trước đây nhiều.
+d:A 这可以说是里程碑。=Đây có thể nói là cột mốc.
+d:B 是的，但是伦理和监管的问题也要考虑。=Đúng vậy, nhưng vấn đề luân lý và giám sát quản lý cũng phải xem xét.
+@民俗与信仰|Phong tục dân gian và tín ngưỡng
+w:民俗=phong tục dân gian;信仰=tín ngưỡng;宗教=tôn giáo;佛教=Phật giáo;寺庙=chùa miếu;祭祀=cúng tế;祖先=tổ tiên;吉祥=cát tường;忌讳=kiêng kỵ;迷信=mê tín;风水=phong thuỷ;生肖=con giáp;农历=âm lịch;端午节=Tết Đoan Ngọ;清明节=Tết Thanh Minh;扫墓=tảo mộ;龙舟=thuyền rồng;粽子=bánh ú;庙会=hội chùa;习俗=tập tục
+g:Kiêng kỵ đồng âm|四 gần âm 死, 送钟 đồng âm 送终, nên tránh.|送钟和“送终”同音。=Tặng đồng hồ và "tiễn đưa lúc lâm chung" đồng âm.|很多人忌讳数字四。=Rất nhiều người kiêng kỵ chữ số bốn.
+g:源于 / 源自|Bắt nguồn từ.|端午节源于古代祭祀。=Tết Đoan Ngọ bắt nguồn từ cúng tế cổ đại.|这个习俗源自南方。=Tập tục này bắt nguồn từ miền nam.
+d:A 中国人送礼物有什么忌讳？=Người Trung Quốc tặng quà có kiêng kỵ gì?
+d:B 不能送钟，也不要送四个东西。=Không thể tặng đồng hồ, cũng đừng tặng bốn món đồ.
+d:A 端午节有什么习俗？=Tết Đoan Ngọ có tập tục gì?
+d:B 吃粽子，看龙舟比赛。=Ăn bánh ú, xem thi đấu thuyền rồng.
+d:A 越南也有清明节扫墓的习俗。=Việt Nam cũng có tập tục Tết Thanh Minh tảo mộ.
+d:B 对，都是为了怀念祖先。=Đúng, đều là để hoài niệm tổ tiên.
+@成语与俗语高阶|Thành ngữ và tục ngữ nâng cao
+w:俗语=tục ngữ;谚语=ngạn ngữ;歇后语=câu nói lửng;三人行必有我师=ba người cùng đi ắt có thầy ta;不耻下问=không xấu hổ khi hỏi người dưới;锲而不舍=kiên trì không bỏ;脚踏实地=chân đạp đất thật, làm việc thiết thực;精益求精=đã tốt còn muốn tốt hơn;雪中送炭=giúp người lúc khó khăn;锦上添花=thêm hoa trên gấm;因小失大=vì nhỏ mất lớn;得不偿失=được không bù mất;名副其实=danh xứng với thực;理所当然=đương nhiên là vậy;众所周知=ai ai cũng biết;不言而喻=không nói cũng hiểu;举足轻重=có vai trò quyết định;层出不穷=xuất hiện không ngớt;根深蒂固=ăn sâu bén rễ;耳目一新=mới mẻ hẳn
+g:众所周知，……|Mở đầu bằng điều ai cũng biết.|众所周知，学习需要时间。=Ai ai cũng biết, học tập cần thời gian.|众所周知，水是生命的基础。=Ai ai cũng biết, nước là cơ sở của sinh mệnh.
+g:Sắc thái khen chê|Thành ngữ có nghĩa khen (褒义), chê (贬义) hoặc trung tính (中性). Dùng sai sắc thái là lỗi nặng.|精益求精（褒义）=đã tốt còn muốn tốt hơn (nghĩa khen)|因小失大（贬义）=vì nhỏ mất lớn (nghĩa chê)
+d:A 为了省一点儿钱买便宜货，结果坏了。=Để tiết kiệm một chút tiền mua hàng rẻ, kết quả hỏng rồi.
+d:B 这就是因小失大，得不偿失。=Đây chính là vì nhỏ mất lớn, được không bù mất.
+d:A 谢谢你借钱给我，真是雪中送炭。=Cảm ơn bạn cho tôi mượn tiền, thật là giúp người lúc khó khăn.
+d:B 朋友之间，这是理所当然的。=Giữa bạn bè, đây đương nhiên là vậy.
+d:A 你的中文进步很大。=Tiếng Trung của bạn tiến bộ rất lớn.
+d:B 三人行必有我师，我还要不耻下问。=Ba người cùng đi ắt có thầy ta, tôi còn phải không xấu hổ khi hỏi người dưới.
+@影视与批评|Điện ảnh và phê bình
+w:影视=điện ảnh truyền hình;剧本=kịch bản;剧情=cốt truyện;主角=nhân vật chính;配角=nhân vật phụ;台词=lời thoại;镜头=ống kính, cảnh quay;剪辑=dựng phim;特效=hiệu ứng đặc biệt;票房=doanh thu phòng vé;影评=bình luận phim;伏笔=chi tiết cài cắm trước;高潮=cao trào;结局=kết cục;悬念=tình tiết gây hồi hộp;塑造=xây dựng, nhào nặn;细腻=tinh tế;震撼=chấn động;乏味=nhạt nhẽo
+g:Khen chê có mức độ|可圈可点 = đáng khen; 美中不足 = còn chút thiếu sót.|剧情可圈可点。=Cốt truyện đáng khen.|美中不足的是结局太快。=Còn chút thiếu sót là kết cục quá nhanh.
+g:无疑 / 不免|无疑: không nghi ngờ gì. 不免: không tránh khỏi.|这无疑是今年最好的电影。=Đây không nghi ngờ gì là bộ phim tốt nhất năm nay.|剧情太长，不免乏味。=Cốt truyện quá dài, không tránh khỏi nhạt nhẽo.
+d:A 这部电影的票房很高，你觉得怎么样？=Doanh thu phòng vé của bộ phim này rất cao, bạn cảm thấy thế nào?
+d:B 特效很震撼，但是剧情有点儿乏味。=Hiệu ứng đặc biệt rất chấn động, nhưng cốt truyện hơi nhạt nhẽo.
+d:A 主角塑造得不错。=Nhân vật chính xây dựng không tệ.
+d:B 我更喜欢配角，表演很细腻。=Tôi thích nhân vật phụ hơn, trình diễn rất tinh tế.
+d:A 结局你猜到了吗？=Kết cục bạn đoán được chưa?
+d:B 没有，前面的伏笔我都没注意。=Chưa, chi tiết cài cắm trước ở phía trước tôi đều không chú ý.
+@口译实战|Thực chiến phiên dịch
+w:实战=thực chiến;同传=dịch cabin (dịch song song);交替传译=dịch đuổi;笔记法=phương pháp ghi chép;短时记忆=trí nhớ ngắn hạn;复述=thuật lại;概括=khái quát;省略=lược bỏ;增补=bổ sung thêm;语序=trật tự từ;敬语=kính ngữ;口音=giọng địa phương;方言=phương ngữ;误译=dịch sai;漏译=dịch sót;致辞=phát biểu;嘉宾=khách quý;主办方=ban tổ chức;荣幸=vinh hạnh;圆满=viên mãn, tốt đẹp
+g:Câu mở và kết trong hội nghị|Học thuộc các câu cố định để dịch nhanh.|我很荣幸参加今天的会议。=Tôi rất vinh hạnh tham gia cuộc họp hôm nay.|祝大会圆满成功！=Chúc đại hội thành công tốt đẹp!
+g:Đổi số khi dịch|Tiếng Trung ngắt theo 万 và 亿, tiếng Việt ngắt theo nghìn, triệu, tỷ.|三千万=ba mươi triệu|一亿五千万=một trăm năm mươi triệu
+d:A 明天的致辞你来做交替传译。=Bài phát biểu ngày mai bạn đến làm dịch đuổi.
+d:B 嘉宾有口音吗？=Khách quý có giọng địa phương không?
+d:A 有一点儿，还可能说方言。=Có một chút, còn có thể nói phương ngữ.
+d:B 我先向主办方要稿子，准备术语。=Tôi xin bản thảo với ban tổ chức trước, chuẩn bị thuật ngữ.
+d:A 最怕误译和漏译。=Sợ nhất dịch sai và dịch sót.
+d:B 我会做好笔记，听不清就请他复述。=Tôi sẽ làm tốt ghi chép, nghe không rõ thì mời anh ấy thuật lại.

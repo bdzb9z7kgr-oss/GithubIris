@@ -1,0 +1,140 @@
+@创新与挑战|Đổi mới và thách thức
+w:创新=đổi mới, sáng tạo;挑战=thách thức;突破=đột phá;领域=lĩnh vực;研发=nghiên cứu phát triển;人工智能=trí tuệ nhân tạo;取代=thay thế;趋势=xu thế;前景=triển vọng;潜力=tiềm năng;机遇=cơ hội (thời cơ);应对=ứng phó;转型=chuyển đổi mô hình;效率=hiệu suất
+g:与此同时|Đồng thời với việc đó (văn viết).|技术进步了，与此同时，挑战也来了。=Kỹ thuật tiến bộ rồi, đồng thời với việc đó, thách thức cũng đến rồi.|经济增长，与此同时，收入提高。=Kinh tế tăng trưởng, đồng thời với việc đó, thu nhập nâng cao.
+g:有望|Có hy vọng, có triển vọng (báo chí).|今年有望实现目标。=Năm nay có hy vọng thực hiện mục tiêu.|这项技术有望取得突破。=Kỹ thuật này có hy vọng giành được đột phá.
+d:A 人工智能会取代人的工作吗？=Trí tuệ nhân tạo sẽ thay thế công việc của con người không?
+d:B 有些工作会被取代，与此同时，也会出现新的工作。=Có một số công việc sẽ bị thay thế, đồng thời với việc đó, cũng sẽ xuất hiện công việc mới.
+d:A 那企业该如何应对？=Vậy doanh nghiệp nên ứng phó như thế nào?
+d:B 不断创新，提高效率。=Không ngừng đổi mới, nâng cao hiệu suất.
+d:A 转型的过程恐怕不容易。=Quá trình chuyển đổi mô hình e rằng không dễ.
+d:B 挑战越大，机遇也越大。=Thách thức càng lớn, cơ hội cũng càng lớn.
+@法律与公正|Pháp luật và công bằng
+w:法律=pháp luật;公正=công bằng, công chính;权利=quyền lợi;义务=nghĩa vụ;违反=vi phạm;犯罪=phạm tội;证据=chứng cứ;律师=luật sư;法院=toà án;赔偿=bồi thường;纠纷=tranh chấp;制度=chế độ;遵守=tuân thủ;维护=bảo vệ, giữ gìn
+g:依据 / 根据 + căn cứ|Dựa theo.|依据法律，他应该赔偿。=Căn cứ pháp luật, anh ấy nên bồi thường.|根据合同，我们有这个权利。=Căn cứ hợp đồng, chúng tôi có quyền lợi này.
+g:予以 + động từ hai âm tiết|Cho, tiến hành (rất trang trọng).|公司予以支持。=Công ty cho hỗ trợ.|对违反规定的人予以处理。=Đối với người vi phạm quy định tiến hành xử lý.
+d:A 对方不按合同付款，我该怎么办？=Đối phương không theo hợp đồng thanh toán, tôi nên làm sao?
+d:B 先保存好证据，再找律师。=Lưu giữ tốt chứng cứ trước, rồi tìm luật sư.
+d:A 一定要去法院吗？=Nhất định phải đi toà án không?
+d:B 不一定，有些纠纷可以通过沟通解决。=Không nhất định, có một số tranh chấp có thể thông qua giao tiếp giải quyết.
+d:A 我能要求赔偿吗？=Tôi có thể yêu cầu bồi thường không?
+d:B 可以，法律维护你的权利。=Có thể, pháp luật bảo vệ quyền lợi của bạn.
+@生态与可持续发展|Sinh thái và phát triển bền vững
+w:生态=sinh thái;可持续=bền vững;能源=năng lượng;太阳能=năng lượng mặt trời;排放=thải ra, xả thải;气候=khí hậu;灾害=thiên tai, thảm hoạ;破坏=phá hoại;恢复=khôi phục;物种=giống loài;濒临=sắp, kề bên (nguy cơ);平衡=cân bằng;措施=biện pháp;采取=áp dụng, thực hiện
+g:采取……措施|Áp dụng biện pháp.|政府采取了有效措施。=Chính phủ đã áp dụng biện pháp có hiệu quả.|必须采取措施减少排放。=Phải áp dụng biện pháp giảm bớt xả thải.
+g:以免|Để tránh (kết quả xấu).|请提前准备，以免迟到。=Xin chuẩn bị trước, để tránh đến muộn.|要保护森林，以免破坏生态平衡。=Cần bảo vệ rừng, để tránh phá hoại cân bằng sinh thái.
+d:A 近年来，气候灾害越来越多。=Những năm gần đây, thảm hoạ khí hậu càng ngày càng nhiều.
+d:B 这和碳排放增加有关。=Điều này liên quan với xả thải các-bon tăng thêm.
+d:A 各国采取了哪些措施？=Các nước đã áp dụng những biện pháp nào?
+d:B 发展太阳能，减少使用煤。=Phát triển năng lượng mặt trời, giảm bớt sử dụng than.
+d:A 被破坏的生态能恢复吗？=Sinh thái bị phá hoại có thể khôi phục không?
+d:B 需要很长时间，所以现在就要行动。=Cần thời gian rất dài, cho nên bây giờ liền phải hành động.
+@成语的智慧|Trí tuệ của thành ngữ
+w:成语=thành ngữ;智慧=trí tuệ;典故=điển cố;比喻=ví von;含义=hàm nghĩa;半途而废=bỏ dở giữa chừng;画蛇添足=vẽ rắn thêm chân;一举两得=một công đôi việc;入乡随俗=nhập gia tuỳ tục;熟能生巧=quen tay hay việc;井底之蛙=ếch ngồi đáy giếng;亡羊补牢=mất dê mới sửa chuồng;精通=tinh thông;恰当=thoả đáng
+g:Thành ngữ trong câu|Thành ngữ làm vị ngữ, định ngữ (+ 的) hoặc bổ ngữ.|学汉语不能半途而废。=Học tiếng Hán không thể bỏ dở giữa chừng.|这是一举两得的办法。=Đây là cách một công đôi việc.
+g:所谓……就是……|Cái gọi là... chính là...|所谓熟能生巧，就是多练习。=Cái gọi là quen tay hay việc, chính là luyện tập nhiều.|所谓朋友，就是互相帮助的人。=Cái gọi là bạn bè, chính là người giúp đỡ lẫn nhau.
+d:A “画蛇添足”这个成语是什么意思？=Thành ngữ "vẽ rắn thêm chân" này là ý nghĩa gì?
+d:B 比喻做了多余的事，反而不好。=Ví von làm việc thừa, trái lại không tốt.
+d:A 成语太多了，我记不住。=Thành ngữ quá nhiều rồi, tôi nhớ không được.
+d:B 先了解典故，再记含义，就容易了。=Hiểu rõ điển cố trước, rồi nhớ hàm nghĩa, thì dễ rồi.
+d:A 我差点儿想放弃。=Tôi suýt chút nữa muốn từ bỏ.
+d:B 千万不要半途而废，熟能生巧嘛！=Tuyệt đối đừng bỏ dở giữa chừng, quen tay hay việc mà!
+@全球化时代|Thời đại toàn cầu hoá
+w:全球化=toàn cầu hoá;时代=thời đại;贸易=thương mại, mậu dịch;进口=nhập khẩu;出口=xuất khẩu, lối ra;关税=thuế quan;政策=chính sách;跨国=xuyên quốc gia;移民=di dân;多元=đa nguyên, đa dạng;融合=dung hợp, hoà nhập;冲突=xung đột;依赖=phụ thuộc;稳定=ổn định
+g:就……而言|Xét về...|就价格而言，进口产品更贵。=Xét về giá cả, sản phẩm nhập khẩu đắt hơn.|就我个人而言，我支持这个政策。=Xét về cá nhân tôi, tôi ủng hộ chính sách này.
+g:何况|Huống chi.|大人都不懂，何况孩子？=Người lớn đều không hiểu, huống chi trẻ con?|平时都堵车，何况节日。=Bình thường đều tắc đường, huống chi ngày lễ.
+d:A 你怎么看全球化？=Bạn nhìn nhận toàn cầu hoá thế nào?
+d:B 就经济而言，它促进了贸易。=Xét về kinh tế, nó đã thúc đẩy thương mại.
+d:A 但是各国也互相依赖。=Nhưng các nước cũng phụ thuộc lẫn nhau.
+d:B 对，一个国家的政策会影响全世界。=Đúng, chính sách của một quốc gia sẽ ảnh hưởng toàn thế giới.
+d:A 文化方面呢？=Còn phương diện văn hoá?
+d:B 有冲突，也有融合。=Có xung đột, cũng có dung hợp.
+@文学之美|Vẻ đẹp của văn học
+w:文学=văn học;诗歌=thơ ca;散文=tản văn;情节=tình tiết;人物=nhân vật;描写=miêu tả;表达=biểu đạt;感情=tình cảm;深刻=sâu sắc;生动=sinh động;想象=tưởng tượng;创作=sáng tác;欣赏=thưởng thức;启示=gợi mở, bài học rút ra
+g:仿佛 / 好像……似的|Dường như, tựa như.|他仿佛回到了童年。=Anh ấy dường như đã trở về tuổi thơ.|月亮好像盘子似的。=Mặt trăng giống như cái đĩa vậy.
+g:Phép tu từ trong bài viết|Dùng 比喻 (so sánh), 拟人 (nhân hoá), 排比 (điệp cấu trúc) để viết sinh động.|时间像流水一样。=Thời gian giống như nước chảy.|小草偷偷地从土里钻出来。=Cỏ non lén lút từ trong đất chui ra.
+d:A 你最近在看什么书？=Bạn gần đây đang xem sách gì?
+d:B 一本散文，描写得非常生动。=Một quyển tản văn, miêu tả vô cùng sinh động.
+d:A 我更喜欢情节丰富的小说。=Tôi thích tiểu thuyết tình tiết phong phú hơn.
+d:B 散文虽然情节简单，但是感情很深刻。=Tản văn tuy tình tiết đơn giản, nhưng tình cảm rất sâu sắc.
+d:A 看完以后有什么启示？=Sau khi xem xong có gợi mở gì?
+d:B 要学会欣赏平凡的生活。=Cần học được cách thưởng thức cuộc sống bình thường.
+@企业管理|Quản trị doanh nghiệp
+w:企业=doanh nghiệp;管理=quản lý;战略=chiến lược;决策=quyết sách;执行=thực thi;监督=giám sát;考核=đánh giá, sát hạch;激励=khích lệ;人才=nhân tài;流失=thất thoát, chảy mất;品牌=thương hiệu;营销=tiếp thị;客户=khách hàng (đối tác);需求=nhu cầu;供应链=chuỗi cung ứng;流程=quy trình;优化=tối ưu hoá;亏损=thua lỗ;盈利=có lãi
+g:以……为主 / 以……为重|Lấy... làm chính, coi trọng.|公司以客户为重。=Công ty lấy khách hàng làm trọng.|生产以质量为主。=Sản xuất lấy chất lượng làm chính.
+g:从而|Từ đó, do đó (kết quả của việc trước).|优化流程，从而提高效率。=Tối ưu hoá quy trình, từ đó nâng cao hiệu suất.|降低成本，从而增加利润。=Hạ thấp chi phí, từ đó tăng thêm lợi nhuận.
+d:A 公司今年为什么亏损？=Công ty năm nay tại sao thua lỗ?
+d:B 供应链出了问题，成本太高。=Chuỗi cung ứng xảy ra vấn đề, chi phí quá cao.
+d:A 有什么战略可以改变？=Có chiến lược gì có thể thay đổi?
+d:B 先优化流程，从而提高效率。=Tối ưu hoá quy trình trước, từ đó nâng cao hiệu suất.
+d:A 人才流失也很严重。=Thất thoát nhân tài cũng rất nghiêm trọng.
+d:B 所以要改进考核，激励员工。=Cho nên phải cải tiến đánh giá, khích lệ nhân viên.
+@医学与生命|Y học và sự sống
+w:医学=y học;临床=lâm sàng;诊断=chẩn đoán;治疗=điều trị;症状=triệu chứng;疾病=bệnh tật;癌症=ung thư;疫苗=vắc-xin;免疫=miễn dịch;细胞=tế bào;基因=gen;遗传=di truyền;手术=phẫu thuật;麻醉=gây mê;康复=phục hồi sức khoẻ;预防=phòng ngừa;感染=lây nhiễm;器官=cơ quan nội tạng;寿命=tuổi thọ;副作用=tác dụng phụ
+g:患有 + bệnh|Mắc bệnh (trang trọng).|他患有遗传疾病。=Anh ấy mắc bệnh tật di truyền.|患有这种病的人需要手术。=Người mắc loại bệnh này cần phẫu thuật.
+g:不外乎|Không ngoài, chỉ gồm.|预防的方法不外乎运动和饮食。=Phương pháp phòng ngừa không ngoài vận động và ăn uống.|原因不外乎这几个。=Nguyên nhân không ngoài mấy cái này.
+d:A 医生，诊断结果怎么样？=Bác sĩ, kết quả chẩn đoán thế nào?
+d:B 发现得早，手术可以治疗。=Phát hiện sớm, phẫu thuật có thể điều trị.
+d:A 手术有副作用吗？=Phẫu thuật có tác dụng phụ không?
+d:B 麻醉以后可能会头晕。=Sau khi gây mê có thể sẽ chóng mặt.
+d:A 多久能康复？=Bao lâu có thể phục hồi sức khoẻ?
+d:B 一个月左右，要注意预防感染。=Khoảng một tháng, cần chú ý phòng ngừa lây nhiễm.
+@宇宙探索|Khám phá vũ trụ
+w:宇宙=vũ trụ;探索=khám phá;航天=hàng không vũ trụ;火箭=tên lửa;卫星=vệ tinh;发射=phóng;轨道=quỹ đạo;宇航员=phi hành gia;太空=không gian vũ trụ;行星=hành tinh;恒星=sao, hằng tinh;银河系=Dải Ngân Hà;引力=lực hấp dẫn;望远镜=kính viễn vọng;观测=quan trắc;奥秘=điều huyền bí;登陆=đổ bộ;模拟=mô phỏng;精确=chính xác tuyệt đối;浩瀚=mênh mông
+g:迄今为止|Cho đến nay.|迄今为止，人类只登陆过月球。=Cho đến nay, loài người chỉ từng đổ bộ mặt trăng.|这是迄今为止最大的望远镜。=Đây là kính viễn vọng lớn nhất cho đến nay.
+g:Đại lượng + 达 / 高达|Đạt tới mức.|温度高达五百度。=Nhiệt độ cao tới 500 độ.|距离达四十万公里。=Khoảng cách đạt tới bốn trăm nghìn ki-lô-mét.
+d:A 昨天火箭发射成功了吗？=Hôm qua tên lửa phóng thành công chưa?
+d:B 成功了，卫星已经进入轨道。=Thành công rồi, vệ tinh đã đi vào quỹ đạo.
+d:A 宇航员在太空怎么生活？=Phi hành gia ở không gian vũ trụ sống thế nào?
+d:B 他们先在地面模拟训练很久。=Họ mô phỏng huấn luyện rất lâu ở mặt đất trước.
+d:A 宇宙还有很多奥秘。=Vũ trụ còn có rất nhiều điều huyền bí.
+d:B 是啊，人类的探索才刚刚开始。=Đúng vậy, sự khám phá của loài người mới vừa bắt đầu.
+@心灵与幸福|Tâm hồn và hạnh phúc
+w:心灵=tâm hồn;欲望=ham muốn;满足=thoả mãn;知足=biết đủ;孤独=cô độc;寂寞=cô quạnh;烦恼=phiền não;忧愁=ưu sầu;宽容=khoan dung;包容=bao dung;感恩=biết ơn;陪伴=bầu bạn;回忆=hồi ức;怀念=hoài niệm;坦率=thẳng thắn;执着=kiên định theo đuổi;从容=ung dung;充实=phong phú, đầy đủ;平凡=bình thường;信念=niềm tin
+g:莫过于|Không gì hơn...|最幸福的事莫过于家人健康。=Việc hạnh phúc nhất không gì hơn người nhà khoẻ mạnh.|最难的莫过于坚持。=Khó nhất không gì hơn kiên trì.
+g:与其说……不如说……|Nói là... không bằng nói là...|与其说他孤独，不如说他喜欢安静。=Nói anh ấy cô độc, không bằng nói anh ấy thích yên tĩnh.|与其说是失败，不如说是经验。=Nói là thất bại, không bằng nói là kinh nghiệm.
+d:A 你觉得什么是幸福？=Bạn cảm thấy hạnh phúc là gì?
+d:B 最幸福的莫过于家人的陪伴。=Hạnh phúc nhất không gì hơn sự bầu bạn của người nhà.
+d:A 很多人有钱，却很孤独。=Rất nhiều người có tiền, nhưng lại rất cô độc.
+d:B 因为欲望越多，烦恼越多。=Bởi vì ham muốn càng nhiều, phiền não càng nhiều.
+d:A 所以要知足，学会感恩。=Cho nên phải biết đủ, học được cách biết ơn.
+d:B 对，平凡的生活也可以很充实。=Đúng, cuộc sống bình thường cũng có thể rất phong phú.
+@新闻语言|Ngôn ngữ tin tức
+w:发言人=người phát ngôn;声明=tuyên bố;会晤=hội đàm gặp mặt;访问=thăm viếng;外交=ngoại giao;总统=tổng thống;总理=thủ tướng;主席=chủ tịch;选举=bầu cử;投票=bỏ phiếu;抗议=kháng nghị;危机=khủng hoảng;谴责=lên án;呼吁=kêu gọi;援助=viện trợ;难民=người tị nạn;签署=ký kết;协议=thoả thuận;局势=cục diện;紧急=khẩn cấp
+g:就……达成协议 / 发表声明|就 + vấn đề: xoay quanh vấn đề nào.|两国就贸易达成协议。=Hai nước đã đạt được thoả thuận về thương mại.|总理就局势发表声明。=Thủ tướng đã ra tuyên bố về cục diện.
+g:Tiêu đề báo|Bỏ 了, 的, 是; dùng từ đơn âm tiết: 将 = 会, 与 = 和, 赴 = đi đến.|总统将赴北京访问=Tổng thống sẽ đến Bắc Kinh thăm viếng|两国签署新协议=Hai nước ký kết thoả thuận mới
+d:A 今天有什么重要新闻？=Hôm nay có tin tức quan trọng gì?
+d:B 两国总理举行了会晤。=Thủ tướng hai nước đã tổ chức hội đàm gặp mặt.
+d:A 谈了什么？=Đã bàn gì?
+d:B 就经济危机交换了意见，并签署了协议。=Đã trao đổi ý kiến về khủng hoảng kinh tế, và đã ký kết thoả thuận.
+d:A 发言人怎么说？=Người phát ngôn nói thế nào?
+d:B 他呼吁各国向难民提供援助。=Anh ấy kêu gọi các nước cung cấp viện trợ cho người tị nạn.
+@艺术鉴赏|Thưởng lãm nghệ thuật
+w:鉴赏=thưởng lãm, thẩm định;书法=thư pháp;绘画=hội hoạ;雕塑=điêu khắc;陶瓷=gốm sứ;剪纸=cắt giấy;刺绣=thêu;戏曲=hí khúc;旋律=giai điệu;节奏=nhịp điệu;乐器=nhạc cụ;舞蹈=vũ đạo;风格=phong cách;流派=trường phái;灵感=linh cảm, cảm hứng;杰作=kiệt tác;精致=tinh xảo;朴素=mộc mạc;审美=thẩm mỹ;传承=truyền thừa
+g:Động từ + 出|Làm lộ ra, tạo ra.|作品表现出独特的风格。=Tác phẩm thể hiện ra phong cách độc đáo.|他看出了我的想法。=Anh ấy nhìn ra suy nghĩ của tôi.
+g:不愧是|Không hổ là.|不愧是大师的杰作。=Không hổ là kiệt tác của bậc thầy.|你不愧是书法老师。=Bạn không hổ là giáo viên thư pháp.
+d:A 这件陶瓷真精致。=Món gốm sứ này thật tinh xảo.
+d:B 不愧是大师的杰作。=Không hổ là kiệt tác của bậc thầy.
+d:A 他的风格属于哪个流派？=Phong cách của anh ấy thuộc trường phái nào?
+d:B 他从传统绘画中获得灵感。=Anh ấy giành được cảm hứng từ hội hoạ truyền thống.
+d:A 现在年轻人学剪纸、刺绣的多吗？=Bây giờ người trẻ học cắt giấy, thêu nhiều không?
+d:B 不多，这些技艺需要有人传承。=Không nhiều, những kỹ nghệ này cần có người truyền thừa.
+@成语故事续篇|Thành ngữ, phần tiếp theo
+w:守株待兔=ôm cây đợi thỏ;自相矛盾=tự mâu thuẫn;对牛弹琴=đàn gảy tai trâu;掩耳盗铃=bịt tai trộm chuông;拔苗助长=nhổ mầm giúp lớn, dục tốc bất đạt;塞翁失马=tái ông mất ngựa;刻舟求剑=khắc thuyền tìm gươm;狐假虎威=cáo mượn oai hùm;愚公移山=Ngu Công dời núi;胸有成竹=có sẵn chủ ý trong lòng;不可思议=không thể tưởng tượng nổi;迫不及待=không thể chờ thêm;小心翼翼=hết sức cẩn thận;讲究=chú trọng;讥笑=chế giễu;愚蠢=ngu xuẩn;寓言=truyện ngụ ngôn;警示=cảnh tỉnh;比方=ví dụ, ví như;道理=đạo lý, lý lẽ
+g:Cấu trúc thành ngữ bốn chữ|Nhiều thành ngữ có dạng động + danh + động + danh, đọc ngắt 2/2.|守株 / 待兔=ôm cây / đợi thỏ|刻舟 / 求剑=khắc thuyền / tìm gươm
+g:用……来比喻……|Dùng... để ví von...|人们用“守株待兔”来比喻不努力的人。=Mọi người dùng "ôm cây đợi thỏ" để ví von người không nỗ lực.|用“对牛弹琴”来比喻说话不看对象。=Dùng "đàn gảy tai trâu" để ví von nói chuyện không xem đối tượng.
+d:A 你给孩子讲什么故事？=Bạn kể câu chuyện gì cho trẻ con?
+d:B 讲“守株待兔”，这是一个寓言。=Kể "ôm cây đợi thỏ", đây là một truyện ngụ ngôn.
+d:A 它有什么道理？=Nó có đạo lý gì?
+d:B 不努力，只等运气，是很愚蠢的。=Không nỗ lực, chỉ đợi vận may, là rất ngu xuẩn.
+d:A 那“拔苗助长”呢？=Vậy còn "nhổ mầm giúp lớn"?
+d:B 告诉我们做事不能太着急。=Cho chúng ta biết làm việc không thể quá sốt ruột.
+@城市与乡村|Thành thị và nông thôn
+w:乡村=làng quê;农业=nông nghiệp;农民=nông dân;丰收=được mùa;种植=trồng trọt;灌溉=tưới tiêu;农产品=nông sản;贫困=nghèo khó;脱贫=thoát nghèo;振兴=chấn hưng;基础设施=cơ sở hạ tầng;投入=đầu tư vào, dồn vào;创业=khởi nghiệp;返乡=về quê;留守儿童=trẻ em ở lại quê;特产=đặc sản;带动=kéo theo, thúc đẩy;居民=cư dân;拆迁=giải toả di dời;宜居=đáng sống
+g:随着……，……也随之……|Theo đó mà thay đổi.|经济发展了，生活也随之改变。=Kinh tế phát triển rồi, cuộc sống cũng theo đó thay đổi.|人口增加，需求随之增长。=Dân số tăng thêm, nhu cầu theo đó tăng trưởng.
+g:靠……为生|Sống dựa vào...|村民靠种植为生。=Dân làng sống dựa vào trồng trọt.|他靠卖特产为生。=Anh ấy sống dựa vào bán đặc sản.
+d:A 听说你辞职返乡了？=Nghe nói bạn từ chức về quê rồi?
+d:B 对，我回农村创业，卖农产品。=Đúng, tôi về nông thôn khởi nghiệp, bán nông sản.
+d:A 乡村的基础设施怎么样？=Cơ sở hạ tầng của làng quê thế nào?
+d:B 政府投入很多，现在很宜居。=Chính phủ đầu tư vào rất nhiều, bây giờ rất đáng sống.
+d:A 能带动当地农民吗？=Có thể kéo theo nông dân địa phương không?
+d:B 能，今年丰收，很多家庭脱贫了。=Có thể, năm nay được mùa, rất nhiều gia đình thoát nghèo rồi.
