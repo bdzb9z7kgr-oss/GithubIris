@@ -1,6 +1,6 @@
 # Khoá học tiếng Trung, HSK 1 đến HSK 7–9
 
-Trang học tiếng Trung cho người Việt mới bắt đầu: 62 bài, gồm phát âm, từ mới, ngữ pháp, hội thoại, viết chữ, kiểm tra và ôn tập.
+Trang học tiếng Trung cho người Việt mới bắt đầu: 108 bài, gồm phát âm, từ mới, ngữ pháp, hội thoại, viết chữ, kiểm tra và ôn tập.
 
 - Mở thử: `python3 -m http.server` trong thư mục này, rồi vào `http://localhost:8000`.
 - Nội dung bài học: `noi-dung/hsk*.txt`. Dòng `@` là tên bài, `w:` từ mới, `g:` ngữ pháp, `d:` hội thoại.

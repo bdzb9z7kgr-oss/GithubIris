@@ -78,3 +78,103 @@ d:A 可是大家见面交流少了。=Nhưng mà mọi người gặp mặt giao
 d:B 你反对孩子使用手机吗？=Bạn phản đối trẻ con sử dụng điện thoại di động không?
 d:A 不反对，但是时间不能太长。=Không phản đối, nhưng thời gian không thể quá dài.
 d:B 我支持你的看法。=Tôi ủng hộ quan điểm của bạn.
+@爱情与婚姻|Tình yêu và hôn nhân
+w:爱情=tình yêu;结婚=kết hôn;离婚=ly hôn;婚礼=đám cưới;恋爱=yêu đương;约会=hẹn hò;浪漫=lãng mạn;感动=cảm động;幸福=hạnh phúc;共同=chung, cùng nhau;吵架=cãi nhau;商量=bàn bạc;家庭=gia đình;父母=bố mẹ;亲情=tình thân;温柔=dịu dàng;吃惊=ngạc nhiên;拒绝=từ chối;承认=thừa nhận
+g:刚 và 刚才|刚 là phó từ (vừa mới), 刚才 là danh từ thời gian (lúc nãy).|他们刚结婚。=Họ vừa mới kết hôn.|刚才你去哪儿了？=Lúc nãy bạn đi đâu rồi?
+g:并 + 不/没|Nhấn mạnh phủ định, trái với suy nghĩ thường.|他并不浪漫。=Anh ấy hoàn toàn không lãng mạn.|我并没拒绝。=Tôi hoàn toàn không từ chối.
+d:A 听说你要结婚了，祝你幸福！=Nghe nói bạn sắp kết hôn rồi, chúc bạn hạnh phúc!
+d:B 谢谢！婚礼在下个月。=Cảm ơn! Đám cưới ở tháng sau.
+d:A 你们恋爱多久了？=Các bạn yêu đương bao lâu rồi?
+d:B 三年了。他并不浪漫，但是很关心我。=Ba năm rồi. Anh ấy hoàn toàn không lãng mạn, nhưng rất quan tâm tôi.
+d:A 你们会吵架吗？=Các bạn có cãi nhau không?
+d:B 有时候会，但是有事我们一起商量。=Có lúc có, nhưng có việc chúng tôi cùng nhau bàn bạc.
+@第一印象|Ấn tượng đầu tiên
+w:印象=ấn tượng;礼貌=lễ phép;活泼=hoạt bát;害羞=xấu hổ, ngại ngùng;骄傲=kiêu ngạo, tự hào;粗心=cẩu thả;勇敢=dũng cảm;懒=lười;马虎=qua loa;成熟=chín chắn;冷静=bình tĩnh;严格=nghiêm khắc;友好=thân thiện;外向=hướng ngoại;内向=hướng nội;优点=ưu điểm;表扬=khen ngợi;批评=phê bình;熟悉=quen thuộc
+g:给……留下……印象|Để lại ấn tượng cho ai.|她给我留下了很好的印象。=Cô ấy đã để lại cho tôi ấn tượng rất tốt.|他给大家的印象不错。=Ấn tượng anh ấy cho mọi người không tệ.
+g:……，却……|Nhưng lại, đứng sau chủ ngữ của vế hai.|他很聪明，却很懒。=Anh ấy rất thông minh, nhưng lại rất lười.|天很冷，他却穿得很少。=Trời rất lạnh, anh ấy lại mặc rất ít.
+d:A 新来的同事给你什么印象？=Đồng nghiệp mới đến cho bạn ấn tượng gì?
+d:B 很有礼貌，也很友好。=Rất lễ phép, cũng rất thân thiện.
+d:A 可是他不太爱说话。=Nhưng mà anh ấy không thích nói chuyện lắm.
+d:B 他比较内向，熟悉以后就好了。=Anh ấy tương đối hướng nội, sau khi quen thuộc thì tốt rồi.
+d:A 工作怎么样？=Công việc thế nào?
+d:B 很认真，从来不马虎，经理常常表扬他。=Rất nghiêm túc, trước giờ không qua loa, giám đốc thường xuyên khen ngợi anh ấy.
+@在餐厅请客|Mời khách ở nhà hàng
+w:餐厅=nhà hàng;请客=mời khách, đãi khách;干杯=cạn ly;啤酒=bia;葡萄酒=rượu vang;果汁=nước ép hoa quả;饼干=bánh quy;巧克力=sô cô la;西红柿=cà chua;土豆=khoai tây;豆腐=đậu phụ;盐=muối;汤=canh;烤鸭=vịt quay;饮料=đồ uống;尝=nếm;香=thơm;剩=còn thừa;打包=đóng gói mang về;小吃=món ăn vặt
+g:Động từ + 得/不 + 了|Có khả năng làm hết, làm được hay không.|这么多菜我吃不了。=Nhiều món như vậy tôi ăn không hết.|明天你来得了吗？=Ngày mai bạn đến được không?
+g:不管……都……|Bất kể... đều... (khẩu ngữ của 无论).|不管多贵，我都买。=Bất kể đắt bao nhiêu, tôi đều mua.|不管谁来，都欢迎。=Bất kể ai đến, đều hoan nghênh.
+d:A 今天我请客，大家别客气。=Hôm nay tôi mời khách, mọi người đừng khách sáo.
+d:B 这家餐厅的烤鸭很有名，尝尝吧。=Vịt quay của nhà hàng này rất nổi tiếng, nếm thử đi.
+d:A 真香！再来一个豆腐汤。=Thật thơm! Lấy thêm một canh đậu phụ.
+d:B 菜太多了，我们吃不了。=Món nhiều quá rồi, chúng ta ăn không hết.
+d:A 没关系，剩下的可以打包。=Không sao, phần còn thừa có thể đóng gói mang về.
+d:B 好，来，干杯！=Được, nào, cạn ly!
+@学习的困难|Khó khăn trong học tập
+w:困难=khó khăn;放弃=từ bỏ;预习=chuẩn bị bài trước;笔记=ghi chép;填空=điền vào chỗ trống;答案=đáp án;正确=chính xác;错误=sai lầm;解释=giải thích;举例=nêu ví dụ;语法点=điểm ngữ pháp;基础=nền tảng, cơ sở;重点=trọng điểm;笑话=truyện cười;猜=đoán;查=tra;记=ghi nhớ;背=học thuộc;熟练=thành thạo;奖学金=học bổng
+g:Động từ + 下来 / 下去|下来: giữ lại, kéo dài đến nay. 下去: tiếp tục về sau.|请把重点记下来。=Xin ghi trọng điểm lại.|再难也要学下去。=Khó nữa cũng phải học tiếp.
+g:不得了 / 极了|Mức độ rất cao, đứng sau tính từ.|他高兴得不得了。=Anh ấy vui không chịu nổi.|答案简单极了。=Đáp án đơn giản cực kỳ.
+d:A 汉字太难记了，我想放弃。=Chữ Hán quá khó nhớ rồi, tôi muốn từ bỏ.
+d:B 千万别放弃，有困难我帮你。=Tuyệt đối đừng từ bỏ, có khó khăn tôi giúp bạn.
+d:A 你是怎么记汉字的？=Bạn là ghi nhớ chữ Hán như thế nào?
+d:B 上课以前预习，下课以后把笔记整理下来。=Trước khi lên lớp chuẩn bị bài trước, sau khi tan học sắp xếp ghi chép lại.
+d:A 有的语法我不懂。=Có ngữ pháp tôi không hiểu.
+d:B 可以请老师解释，再举例说明。=Có thể nhờ giáo viên giải thích, rồi nêu ví dụ nói rõ.
+@办公室的一天|Một ngày ở văn phòng
+w:加班=tăng ca;出差=đi công tác;任务=nhiệm vụ;安排=sắp xếp;打印=in;材料=tài liệu, vật liệu;传真=fax;复杂=phức tạp;顺便=nhân tiện;及时=kịp thời;奖金=tiền thưởng;调查=điều tra;讨论会=buổi thảo luận;意见=ý kiến;建议=kiến nghị;提醒=nhắc nhở;通知=thông báo;辛苦=vất vả;整理=sắp xếp, chỉnh lý
+g:顺便|Nhân tiện làm thêm việc khác.|你去打印的时候，顺便帮我拿一下材料。=Lúc bạn đi in, nhân tiện giúp tôi lấy tài liệu một chút.|我出差，顺便看看朋友。=Tôi đi công tác, nhân tiện thăm bạn bè.
+g:按照……|Theo, dựa theo quy định hoặc kế hoạch.|请按照计划完成任务。=Xin hoàn thành nhiệm vụ theo kế hoạch.|按照通知，明天放假。=Theo thông báo, ngày mai nghỉ lễ.
+d:A 会议材料整理好了吗？=Tài liệu cuộc họp sắp xếp xong chưa?
+d:B 整理好了，我现在去打印。=Sắp xếp xong rồi, tôi bây giờ đi in.
+d:A 顺便通知一下大家，三点开会。=Nhân tiện thông báo một chút cho mọi người, 3 giờ họp.
+d:B 好的。今天又要加班吗？=Được rồi. Hôm nay lại phải tăng ca à?
+d:A 恐怕要，这个任务有点儿复杂。=E rằng phải, nhiệm vụ này hơi phức tạp.
+d:B 没关系，我会及时完成的。=Không sao, tôi sẽ kịp thời hoàn thành.
+@看病买药|Khám bệnh mua thuốc
+w:大夫=bác sĩ (khẩu ngữ);病人=bệnh nhân;皮肤=da;胳膊=cánh tay;腰=eo, lưng dưới;出汗=ra mồ hôi;头晕=chóng mặt;过敏=dị ứng;血=máu;体温=nhiệt độ cơ thể;药店=hiệu thuốc;片=viên, lát;饭后=sau bữa ăn;禁止=cấm;吸烟=hút thuốc (văn viết);戒=cai;危险=nguy hiểm;死=chết;救=cứu;挂号=lấy số khám bệnh
+g:Tần suất: 一天三次|Khoảng thời gian + số lần, đứng sau động từ.|这个药一天吃三次，一次两片。=Thuốc này một ngày uống ba lần, một lần hai viên.|我一个星期锻炼两次。=Tôi một tuần rèn luyện hai lần.
+g:千万|Tuyệt đối (khuyên nhủ), thường đi với 别, 不要, 要.|千万别忘了吃药。=Tuyệt đối đừng quên uống thuốc.|开车千万要小心。=Lái xe tuyệt đối phải cẩn thận.
+d:A 大夫，我头晕，一直出汗。=Bác sĩ, tôi chóng mặt, luôn ra mồ hôi.
+d:B 先量一下体温。你对什么药过敏吗？=Đo nhiệt độ cơ thể một chút trước. Bạn dị ứng với thuốc gì không?
+d:A 没有。这个药怎么吃？=Không có. Thuốc này uống thế nào?
+d:B 一天三次，一次两片，饭后吃。=Một ngày ba lần, một lần hai viên, uống sau bữa ăn.
+d:A 我可以吸烟吗？=Tôi có thể hút thuốc không?
+d:B 千万不要，最好把烟戒了。=Tuyệt đối đừng, tốt nhất cai thuốc đi.
+@动物朋友|Những người bạn động vật
+w:老虎=hổ;狮子=sư tử;猴子=khỉ;熊猫=gấu trúc;大象=voi;兔子=thỏ;蛇=rắn;动物园=vườn bách thú;尾巴=đuôi;叶子=lá;竹子=tre trúc;活=sống;野生=hoang dã;数=đếm;只=con, chiếc (lượng từ);捉=bắt;可怜=đáng thương;吓=doạ, hoảng sợ;美丽=xinh đẹp
+g:以为 và 认为|以为: tưởng (sai sự thật). 认为: cho rằng (ý kiến).|我以为你走了。=Tôi tưởng bạn đi rồi.|我认为应该保护动物。=Tôi cho rằng nên bảo vệ động vật.
+g:Lượng từ cho động vật|只 phổ biến, 头 cho voi/bò/lợn, 条 cho rắn/cá/chó, 匹 cho ngựa.|两只猴子=hai con khỉ|一头大象=một con voi
+d:A 动物园里你最喜欢什么动物？=Trong vườn bách thú bạn thích động vật gì nhất?
+d:B 熊猫，它吃竹子的样子真可爱。=Gấu trúc, dáng vẻ nó ăn tre trúc thật đáng yêu.
+d:A 我以为你会说老虎。=Tôi tưởng bạn sẽ nói hổ.
+d:B 老虎叫的声音吓死我了！=Âm thanh hổ kêu làm tôi sợ chết rồi!
+d:A 现在野生的老虎越来越少了。=Bây giờ hổ hoang dã càng ngày càng ít rồi.
+d:B 真可怜，我们应该保护它们。=Thật đáng thương, chúng ta nên bảo vệ chúng.
+@时间就是生命|Thời gian chính là sinh mệnh
+w:生命=sinh mệnh;准时=đúng giờ;过程=quá trình;结果=kết quả;原来=hoá ra, vốn dĩ;当时=lúc đó;平均=bình quân;世纪=thế kỷ;永远=mãi mãi;暂时=tạm thời;偶尔=thỉnh thoảng;逐渐=dần dần;仍然=vẫn;来得及=kịp;来不及=không kịp;赶=vội, đuổi kịp;同时=đồng thời;不断=không ngừng;到底=rốt cuộc
+g:来得及 / 来不及|Còn kịp / không kịp thời gian.|现在走还来得及。=Bây giờ đi còn kịp.|来不及吃早饭了。=Không kịp ăn bữa sáng rồi.
+g:到底|Rốt cuộc, nhấn mạnh câu hỏi. Không dùng với 吗.|你到底去不去？=Bạn rốt cuộc đi hay không đi?|这到底是谁的？=Cái này rốt cuộc là của ai?
+d:A 快点儿，要来不及了！=Nhanh lên, sắp không kịp rồi!
+d:B 会议到底几点开始？=Cuộc họp rốt cuộc mấy giờ bắt đầu?
+d:A 九点，只剩十分钟了。=9 giờ, chỉ còn mười phút rồi.
+d:B 坐出租车还来得及。=Đi xe taxi còn kịp.
+d:A 你为什么总是不准时？=Bạn tại sao luôn không đúng giờ?
+d:B 偶尔一次，我以后一定注意。=Thỉnh thoảng một lần, tôi sau này nhất định chú ý.
+@演出与艺术|Biểu diễn và nghệ thuật
+w:演出=biểu diễn;京剧=kinh kịch;表演=trình diễn;弹钢琴=chơi đàn piano;音乐会=buổi hoà nhạc;鼓掌=vỗ tay;观看=xem;门票=vé vào cửa;座位=chỗ ngồi;入口=lối vào;排列=sắp xếp thành hàng;著名=nổi tiếng;著作=tác phẩm;导演=đạo diễn;艺术家=nghệ sĩ;吸引人=hấp dẫn;正式=chính thức;开演=bắt đầu diễn;值得=đáng;失望=thất vọng
+g:值得 + động từ|Đáng làm gì.|这个演出值得看。=Buổi biểu diễn này đáng xem.|这本书值得读两遍。=Quyển sách này đáng đọc hai lượt.
+g:遍 và 次|遍: trọn vẹn từ đầu đến cuối. 次: số lần.|这个电影我看了三遍。=Bộ phim này tôi đã xem ba lượt.|我去过一次北京。=Tôi đã từng đi Bắc Kinh một lần.
+d:A 今晚的京剧演出你去看吗？=Buổi biểu diễn kinh kịch tối nay bạn đi xem không?
+d:B 想去，门票还买得到吗？=Muốn đi, vé vào cửa còn mua được không?
+d:A 我有两张，座位在前面。=Tôi có hai tấm, chỗ ngồi ở phía trước.
+d:B 太好了！几点开演？=Tốt quá! Mấy giờ bắt đầu diễn?
+d:A 七点半，我们在入口见。=7 giờ rưỡi, chúng ta gặp ở lối vào.
+d:B 听说演员很著名，一定值得看。=Nghe nói diễn viên rất nổi tiếng, nhất định đáng xem.
+@社会与法律常识|Xã hội và hiểu biết pháp luật
+w:社会=xã hội;国际=quốc tế;民族=dân tộc;首都=thủ đô;亚洲=châu Á;签证=thị thực;大使馆=đại sứ quán;申请=xin, nộp đơn;证明=chứng minh, giấy chứng nhận;表格=bảng biểu;符合=phù hợp, đúng với;允许=cho phép;过期=quá hạn;延长=kéo dài;情况=tình hình;具体=cụ thể;原因=nguyên nhân;关于=về, liên quan đến
+g:关于 và 对于|关于: chủ đề, đặt đầu câu. 对于: thái độ, đối tượng.|关于签证，请问大使馆。=Về thị thực, xin hỏi đại sứ quán.|对于这个情况，我不清楚。=Đối với tình hình này, tôi không rõ ràng.
+g:只要不……就行|Chỉ cần không... là được.|只要不过期就行。=Chỉ cần không quá hạn là được.|只要不下雨就行。=Chỉ cần không mưa là được.
+d:A 您好，我想申请延长签证。=Xin chào, tôi muốn xin kéo dài thị thực.
+d:B 您的签证过期了吗？=Thị thực của ngài quá hạn chưa?
+d:A 还没有，下个星期过期。=Vẫn chưa, tuần sau quá hạn.
+d:B 请填这张表格，说明具体原因。=Xin điền tờ bảng biểu này, nói rõ nguyên nhân cụ thể.
+d:A 还需要什么证明？=Còn cần giấy chứng nhận gì?
+d:B 需要公司的工作证明。=Cần giấy chứng nhận công việc của công ty.

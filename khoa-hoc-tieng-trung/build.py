@@ -17,16 +17,17 @@ def syl(t):
         s=m.group()
         raw+= [p[0] for p in pinyin(s,style=Style.TONE)] if han(s[0]) else ['']*len(s)
     assert len(raw)==len(t),t
-    while i<len(t):
-        for k in KEYS:
-            if t.startswith(k,i):
-                raw[i:i+len(k)]=FIX[k];i+=len(k);break
-        else:i+=1
     for i,c in enumerate(t):
         if c=='一': raw[i]='yī'
         elif c=='不' and raw[i]!='bu': raw[i]='bù'
         elif c=='得' and t[i-1:i+1] not in('取得','两得','所得') and t[max(0,i-1):i+2]!='不得不': raw[i]='de'
         elif c=='儿' and t[i-1:i+1]!='女儿' and t[i:i+2]!='儿子': raw[i]='r'
+    i=0
+    while i<len(t):
+        for k in KEYS:
+            if t.startswith(k,i):
+                raw[i:i+len(k)]=FIX[k];i+=len(k);break
+        else:i+=1
     return raw
 VOW='aāáǎàeēéěèoōóǒò'
 def word(t):
@@ -38,7 +39,7 @@ def word(t):
     return o.strip()
 LV=[('1','hsk1'),('2','hsk2'),('3','hsk3'),('4','hsk4'),('5','hsk5'),('6','hsk6'),('7–9','hsk7')]
 L=[]
-RIENG={('hsk3-1','还'):'huán',('hsk2-1','长'):'cháng',('hsk1-14','过'):'guo',('hsk2-5','要……了'):'yào … le',('hsk2-8','是……的'):'shì … de',('hsk3-9','一边……一边……'):'yībiān … yībiān …'}
+RIENG={('hsk4-15','数'):'shǔ',('hsk4-15','只'):'zhī',('hsk3-1','还'):'huán',('hsk2-1','长'):'cháng',('hsk1-14','过'):'guo',('hsk2-5','要……了'):'yào … le',('hsk2-8','是……的'):'shì … de',('hsk3-9','一边……一边……'):'yībiān … yībiān …'}
 def pair(x):
     a,b=x.split('=',1);return a.strip(),b.strip()
 for lv,(name,f) in enumerate(LV,1):
